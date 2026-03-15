@@ -1,0 +1,101 @@
+[
+    {
+        "exercise": "lateral_rib_breathing",
+        "duration_seconds": 120
+    },
+    {
+        "exercise": "pelvic_tilts",
+        "repetitions": 12
+    },
+    {
+        "exercise": "spine_articulation_bridge",
+        "repetitions": 10
+    },
+    {
+        "exercise": "dead_bug_activation",
+        "repetitions": 20
+    },
+    {
+        "exercise": "the_hundred",
+        "repetitions": 20
+    },
+    {
+        "exercise": "single_leg_stretch",
+        "repetitions": 20
+    },
+    {
+        "exercise": "double_leg_stretch",
+        "repetitions": 12
+    },
+    {
+        "exercise": "hollow_hold",
+        "repetitions": 2
+    },
+    {
+        "exercise": "bridge_march",
+        "repetitions": 20
+    },
+    {
+        "exercise": "single_leg_bridge",
+        "repetitions": 10
+    },
+    {
+        "exercise": "side_lying_leg_lift",
+        "repetitions": 15
+    },
+    {
+        "exercise": "clamshells",
+        "repetitions": 20
+    },
+    {
+        "exercise": "swimming",
+        "duration_seconds": 45,
+        "sets": 3
+    },
+    {
+        "exercise": "prone_back_extension",
+        "repetitions": 12
+    },
+    {
+        "exercise": "hamstring_walkouts",
+        "repetitions": 10
+    },
+    {
+        "exercise": "reverse_plank",
+        "duration_seconds": 30,
+        "sets": 2
+    },
+    {
+        "exercise": "side_plank_with_leg_lift",
+        "repetitions": 10
+    },
+    {
+        "exercise": "pilates_saw",
+        "repetitions": 12
+    },
+    {
+        "exercise": "bird_dog",
+        "repetitions": 16
+    },
+    {
+        "exercise": "hip_flexor_lunge_stretch",
+        "duration_seconds": 45
+    },
+    {
+        "exercise": "pidgeon_stretch",
+        "hold_seconds": 45
+    },
+    {
+        "exercise": "hamstring_stretch",
+        "hold_seconds": 35
+    },
+    {
+        "exercise": "thoracic_rotation",
+        "repetitions": 10
+    },
+    {
+        "exercise": "childs_pose",
+        "duration_seconds": 120
+    }
+
+]

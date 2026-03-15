@@ -1,0 +1,890 @@
+{
+    "lateral_rib_breathing": {
+        "name": "lateral_rib_breathing",
+        "explanation": [
+            "Lie on your back.",
+            "Bend your knees.",
+            "Place your feet flat on the floor.",
+            "Rest your arms beside your body.",
+            "Place your hands on the sides of your ribs.",
+            "Breathe in slowly through the nose.",
+            "Feel the ribs expand sideways.",
+            "Breathe out slowly through the mouth.",
+            "Gently draw the stomach inward.",
+            "Keep the shoulders relaxed."
+        ],
+        "timing": {
+            "duration_seconds": 120,
+            "events": [
+                {
+                    "t": 0,
+                    "say": "Begin breathing."
+                },
+                {
+                    "t": 30,
+                    "say": "Keep breathing slowly."
+                },
+                {
+                    "t": 60,
+                    "say": "Halfway there."
+                },
+                {
+                    "t": 110,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": 115,
+                    "countdown": 5
+                },
+                {
+                    "t": 120,
+                    "say": "Stop."
+                }
+            ]
+        }
+    },
+    "pelvic_tilts": {
+        "name": "pelvic_tilts",
+        "explanation": [
+            "Remain on your back with knees bent.",
+            "Feet stay flat on the floor.",
+            "Arms rest beside the body.",
+            "As you breathe out, tilt your pelvis.",
+            "Press the lower back gently into the mat.",
+            "As you breathe in, return to a neutral spine.",
+            "Move slowly and with control."
+        ],
+        "timing": {
+            "rep_interval_seconds": 4,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Start."
+                },
+                {
+                    "rep": 5,
+                    "say": "Keep moving slowly."
+                },
+                {
+                    "rep": 10,
+                    "say": "Five repetitions remaining."
+                },
+                {
+                    "rep": 14,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": 15,
+                    "say": "And relax."
+                }
+            ]
+        }
+    },
+    "spine_articulation_bridge": {
+        "name": "spine_articulation_bridge",
+        "explanation": [
+            "Lie on your back with knees bent.",
+            "Place your feet hip width apart.",
+            "Rest your arms beside the body.",
+            "Press through the feet.",
+            "Lift the hips slowly.",
+            "Roll the spine off the mat one bone at a time.",
+            "At the top, squeeze the glutes gently.",
+            "Then slowly roll the spine back down."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 6,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Lift the hips."
+                },
+                {
+                    "rep": 5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 9,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": 10,
+                    "say": "Lower down and relax."
+                }
+            ]
+        }
+    },
+    "dead_bug": {
+        "name": "dead_bug",
+        "explanation": [
+            "Lift both legs into tabletop.",
+            "Knees stay above the hips.",
+            "Extend one arm overhead.",
+            "Lower the opposite leg toward the floor.",
+            "Keep the lower back stable.",
+            "Return to the starting position.",
+            "Switch sides."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 3,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Start alternating sides."
+                },
+                {
+                    "rep": 10,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 18,
+                    "say": "Two more repetitions."
+                },
+                {
+                    "rep": 20,
+                    "say": "Stop."
+                }
+            ]
+        }
+    },
+    "the_hundred": {
+        "name": "the_hundred",
+        "explanation": [
+            "Lift the head and shoulders.",
+            "Extend the arms forward.",
+            "Lift the legs into tabletop.",
+            "Begin small arm pumps.",
+            "Inhale for five pumps.",
+            "Exhale for five pumps.",
+            "Keep the stomach muscles tight."
+        ],
+        "timing": {
+            "reps": 10,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Begin pumping."
+                },
+                {
+                    "rep": 5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 9,
+                    "say": "Last breathing cycle."
+                },
+                {
+                    "rep": 10,
+                    "say": "Stop pumping and rest."
+                }
+            ]
+        }
+    },
+    "bridge_march": {
+        "name": "bridge_march",
+        "explanation": [
+            "Lift your hips into a bridge.",
+            "Keep the pelvis level.",
+            "Lift one foot slightly from the floor.",
+            "Lower the foot.",
+            "Lift the other foot.",
+            "Avoid rocking the hips.",
+            "Move slowly and stay stable."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 3,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Begin marching."
+                },
+                {
+                    "rep": 10,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 18,
+                    "say": "Two repetitions remaining."
+                },
+                {
+                    "rep": 20,
+                    "say": "Lower the hips."
+                }
+            ]
+        }
+    },
+    "side_plank_leg_lift": {
+        "name": "side_plank_leg_lift",
+        "explanation": [
+            "Lie on your side.",
+            "Place the elbow under the shoulder.",
+            "Lift the body into a side plank.",
+            "Stack the hips and shoulders.",
+            "Lift the top leg slightly.",
+            "Keep the body in one straight line."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "events": [
+                {
+                    "t": 0,
+                    "say": "Hold the position."
+                },
+                {
+                    "t": 20,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": 25,
+                    "countdown": 5
+                },
+                {
+                    "t": 30,
+                    "say": "Lower down."
+                }
+            ]
+        }
+    },
+    "swimming": {
+        "name": "swimming",
+        "explanation": [
+            "Lie on your stomach.",
+            "Extend the arms forward.",
+            "Extend the legs behind you.",
+            "Lift the opposite arm and leg.",
+            "Alternate sides in a gentle fluttering motion.",
+            "Keep the neck long.",
+            "Keep the stomach muscles engaged."
+        ],
+        "timing": {
+            "duration_seconds": 45,
+            "events": [
+                {
+                    "t": 0,
+                    "say": "Begin swimming."
+                },
+                {
+                    "t": 20,
+                    "say": "Keep alternating."
+                },
+                {
+                    "t": 35,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": 40,
+                    "countdown": 5
+                },
+                {
+                    "t": 45,
+                    "say": "Rest."
+                }
+            ]
+        }
+    },
+    "dead_bug_activation": {
+        "name": "dead_bug_activation",
+        "explanation": [
+            "Lie on your back.",
+            "Lift both legs into tabletop.",
+            "Knees stay above the hips.",
+            "Raise both arms toward the ceiling.",
+            "Slowly extend one arm overhead.",
+            "At the same time lower the opposite leg.",
+            "Keep the lower back stable on the floor.",
+            "Return to the starting position.",
+            "Switch sides."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 3,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Begin alternating sides."
+                },
+                {
+                    "rep": 10,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 18,
+                    "say": "Two repetitions remaining."
+                },
+                {
+                    "rep": 20,
+                    "say": "Relax."
+                }
+            ]
+        }
+    },
+    "single_leg_stretch": {
+        "name": "single_leg_stretch",
+        "explanation": [
+            "Lie on your back.",
+            "Lift the head and shoulders.",
+            "Bring one knee toward the chest.",
+            "Extend the other leg forward.",
+            "Hold the bent knee lightly.",
+            "Switch legs in a smooth motion.",
+            "Keep the core tight.",
+            "Keep the pelvis stable."
+        ],
+        "timing": {
+            "repetitions": 24,
+            "rep_interval_seconds": 2,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Begin switching legs."
+                },
+                {
+                    "rep": 12,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 22,
+                    "say": "Two more repetitions."
+                },
+                {
+                    "rep": 24,
+                    "say": "Rest."
+                }
+            ]
+        }
+    },
+    "double_leg_stretch": {
+        "name": "double_leg_stretch",
+        "explanation": [
+            "Lie on your back.",
+            "Lift the head and shoulders.",
+            "Bring both knees toward the chest.",
+            "Hold the knees with your hands.",
+            "Extend the arms and legs away from the body.",
+            "Reach long through fingers and toes.",
+            "Circle the arms outward.",
+            "Return and hug the knees again."
+        ],
+        "timing": {
+            "repetitions": 15,
+            "rep_interval_seconds": 4,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Start extending."
+                },
+                {
+                    "rep": 8,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 14,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": 15,
+                    "say": "Relax."
+                }
+            ]
+        }
+    },
+    "hollow_hold": {
+        "name": "hollow_hold",
+        "explanation": [
+            "Lie on your back.",
+            "Extend both legs forward.",
+            "Reach the arms overhead.",
+            "Lift the head and shoulders.",
+            "Engage the stomach muscles.",
+            "Keep the lower back close to the floor.",
+            "Hold the body in a shallow curve."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "events": [
+                {
+                    "t": 0,
+                    "say": "Hold the position."
+                },
+                {
+                    "t": 20,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": 25,
+                    "countdown": 5
+                },
+                {
+                    "t": 30,
+                    "say": "Relax."
+                }
+            ]
+        }
+    },
+    "single_leg_bridge": {
+        "name": "single_leg_bridge",
+        "explanation": [
+            "Lie on your back.",
+            "Bend your knees.",
+            "Place the feet flat on the floor.",
+            "Lift one leg into the air.",
+            "Press through the grounded foot.",
+            "Lift the hips into a bridge.",
+            "Keep the pelvis level.",
+            "Lower the hips slowly."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 5,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Lift the hips."
+                },
+                {
+                    "rep": 5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 9,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": 10,
+                    "say": "Lower down."
+                }
+            ]
+        }
+    },
+    "side_lying_leg_lift" :{
+        "name": "side_lying_leg_lift",
+        "explanation": [
+            "Lie on your side.",
+            "Stack your legs.",
+            "Support your head with your arm.",
+            "Lift the top leg upward.",
+            "Use the outer hip muscles.",
+            "Lower the leg slowly.",
+            "Keep the hips stacked."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 2,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Lift the leg."
+                },
+                {
+                    "rep": 10,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 18,
+                    "say": "Two more repetitions."
+                },
+                {
+                    "rep": 20,
+                    "say": "Switch sides."
+                }
+            ]
+        }
+    },
+    "clamshells": {
+        "name": "clamshells",
+        "explanation": [
+            "Lie on your side.",
+            "Bend the knees.",
+            "Keep the feet together.",
+            "Lift the top knee upward.",
+            "Keep the pelvis still.",
+            "Lower the knee slowly.",
+            "Focus on the outer hip muscles."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 2,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Lift the knee."
+                },
+                {
+                    "rep": 10,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 18,
+                    "say": "Two more repetitions."
+                },
+                {
+                    "rep": 20,
+                    "say": "Switch sides."
+                }
+            ]
+        }
+    },
+    "prone_back_extension": {
+        "name": "prone_back_extension",
+        "explanation": [
+            "Lie on your stomach.",
+            "Place your hands beside your shoulders.",
+            "Keep the legs relaxed.",
+            "Lift the chest slightly from the floor.",
+            "Use the muscles of the upper back.",
+            "Keep the neck long.",
+            "Lower slowly."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 4,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Lift the chest."
+                },
+                {
+                    "rep": 6,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 11,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": 12,
+                    "say": "Relax."
+                }
+            ]
+        }
+    },
+    "hamstring_walkouts": {
+        "name": "hamstring_walkouts",
+        "explanation": [
+            "Start in a bridge position.",
+            "Lift the hips.",
+            "Slowly walk the heels away from the body.",
+            "Keep the hips lifted.",
+            "When the legs are almost straight, walk the heels back.",
+            "Keep the core engaged."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 6,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Walk the heels forward."
+                },
+                {
+                    "rep": 5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 9,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": 10,
+                    "say": "Lower the hips."
+                }
+            ]
+        }
+    },
+    "reverse_plank": {
+        "name": "reverse_plank",
+        "explanation": [
+            "Sit on the floor.",
+            "Extend the legs forward.",
+            "Place your hands behind you.",
+            "Press through the hands and heels.",
+            "Lift the hips.",
+            "Open the chest.",
+            "Keep the body in a straight line."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "events": [
+                {
+                    "t": 0,
+                    "say": "Hold the position."
+                },
+                {
+                    "t": 20,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": 25,
+                    "countdown": 5
+                },
+                {
+                    "t": 30,
+                    "say": "Lower down."
+                }
+            ]
+        }
+    },
+    "side_plank_with_leg_lift": {
+        "name": "side_plank_with_leg_lift",
+        "explanation": [
+            "Lie on your side.",
+            "Place your elbow under your shoulder.",
+            "Lift your body into a side plank.",
+            "Stack the hips and shoulders.",
+            "Lift the top leg slightly.",
+            "Keep the body stable."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "events": [
+                {
+                    "t": 0,
+                    "say": "Hold the plank."
+                },
+                {
+                    "t": 20,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": 25,
+                    "countdown": 5
+                },
+                {
+                    "t": 30,
+                    "say": "Lower down."
+                }
+            ]
+        }
+    },
+    "pilates_saw": {
+        "name": "pilates_saw",
+        "explanation": [
+            "Sit upright.",
+            "Extend the legs wide.",
+            "Stretch both arms to the sides.",
+            "Rotate the torso.",
+            "Reach one hand toward the opposite foot.",
+            "Return to the center.",
+            "Switch sides."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 4,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Rotate and reach."
+                },
+                {
+                    "rep": 6,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 11,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": 12,
+                    "say": "Relax."
+                }
+            ]
+        }
+    },
+    "bird_dog": {
+        "name": "bird_dog",
+        "explanation": [
+            "Move onto hands and knees.",
+            "Place the hands under the shoulders.",
+            "Place the knees under the hips.",
+            "Extend one arm forward.",
+            "Extend the opposite leg back.",
+            "Hold briefly.",
+            "Return and switch sides."
+        ],
+        "timing": {
+            "repetitions": 16,
+            "rep_interval_seconds": 3,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Extend and hold."
+                },
+                {
+                    "rep": 8,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 15,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": 16,
+                    "say": "Relax."
+                }
+            ]
+        }
+    },
+    "hip_flexor_lunge_stretch": {
+        "name": "hip_flexor_lunge_stretch",
+        "explanation": [
+            "Step one foot forward into a lunge.",
+            "Lower the back knee to the floor.",
+            "Place the hands on the front thigh.",
+            "Gently push the hips forward.",
+            "Feel the stretch in the front of the hip.",
+            "Keep the chest upright."
+        ],
+        "timing": {
+            "duration_seconds": 45,
+            "events": [
+                {
+                    "t": 0,
+                    "say": "Hold the stretch."
+                },
+                {
+                    "t": 35,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": 40,
+                    "countdown": 5
+                },
+                {
+                    "t": 45,
+                    "say": "Switch sides."
+                }
+            ]
+        }
+    },
+    "pidgeon_stretch": {
+        "name": "pidgeon_stretch",
+        "explanation": [
+            "Bring one knee forward.",
+            "Extend the other leg behind you.",
+            "Lower the hips toward the floor.",
+            "Lean forward slowly.",
+            "Relax into the stretch.",
+            "Feel the stretch in the glutes."
+        ],
+        "timing": {
+            "duration_seconds": 60,
+            "events": [
+                {
+                    "t": 0,
+                    "say": "Hold the stretch."
+                },
+                {
+                    "t": 50,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": 55,
+                    "countdown": 5
+                },
+                {
+                    "t": 60,
+                    "say": "Switch sides."
+                }
+            ]
+        }
+    },
+    "hamstring_stretch": {
+        "name": "hamstring_stretch",
+        "explanation": [
+            "Sit upright.",
+            "Extend one leg forward.",
+            "Reach toward the foot.",
+            "Keep the spine long.",
+            "Feel the stretch in the back of the leg."
+        ],
+        "timing": {
+            "duration_seconds": 40,
+            "events": [
+                {
+                    "t": 0,
+                    "say": "Hold the stretch."
+                },
+                {
+                    "t": 30,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": 35,
+                    "countdown": 5
+                },
+                {
+                    "t": 40,
+                    "say": "Switch sides."
+                }
+            ]
+        }
+    },
+    "thoracic_rotation": {
+        "name": "thoracic_rotation",
+        "explanation": [
+            "Sit or kneel comfortably.",
+            "Keep the hips stable.",
+            "Rotate the upper body slowly.",
+            "Open the chest to one side.",
+            "Return to the center.",
+            "Switch sides."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 3,
+            "events": [
+                {
+                    "rep": 1,
+                    "say": "Rotate slowly."
+                },
+                {
+                    "rep": 5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": 9,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": 10,
+                    "say": "Relax."
+                }
+            ]
+        }
+    },
+    "childs_pose": {
+        "name": "childs_pose",
+        "explanation": [
+            "Kneel on the floor.",
+            "Sit back onto your heels.",
+            "Stretch your arms forward.",
+            "Rest the forehead on the mat.",
+            "Relax the shoulders.",
+            "Breathe slowly."
+        ],
+        "timing": {
+            "duration_seconds": 120,
+            "events": [
+                {
+                    "t": 0,
+                    "say": "Relax and breathe."
+                },
+                {
+                    "t": 110,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": 115,
+                    "countdown": 5
+                },
+                {
+                    "t": 120,
+                    "say": "Slowly sit up."
+                }
+            ]
+        }
+    }
+}
