@@ -1,0 +1,2316 @@
+{
+    "lateral_rib_breathing": {
+        "name": "Lateral Rib Breathing",
+        "description": "A breathing exercise to improve ribcage expansion and diaphragm control.",
+        "explanation": [
+            "Lie on your back.",
+            "Bend your knees.",
+            "Place your feet flat on the floor.",
+            "Rest your arms beside your body.",
+            "Place your hands on the sides of your ribs.",
+            "Breathe in slowly through the nose.",
+            "Feel the ribs expand sideways.",
+            "Breathe out slowly through the mouth.",
+            "Gently draw the stomach inward.",
+            "Keep the shoulders relaxed."
+        ],
+        "timing": {
+            "duration_seconds": 120,
+            "events": [
+                { "t": 0, "say": "Begin breathing." },
+                { "t": 30, "say": "Keep breathing slowly." },
+                { "t": 60, "say": "Halfway there." },
+                { "t": 110, "say": "Ten seconds remaining." },
+                { "t": 5, "countdown": 5 }
+            ]
+        }
+    },
+    "pelvic_tilts": {
+        "name": "Pelvic Tilts",
+        "description": "A gentle movement to mobilise the lower back and activate the deep abdominals.",
+        "explanation": [
+            "Remain on your back with knees bent.",
+            "Feet stay flat on the floor.",
+            "Arms rest beside the body.",
+            "As you breathe out, tilt your pelvis.",
+            "Press the lower back gently into the mat.",
+            "As you breathe in, return to a neutral spine.",
+            "Move slowly and with control."
+        ],
+        "timing": {
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Start." },
+                { "rep": 5, "say": "Keep moving slowly." },
+                { "rep": 10, "say": "Five repetitions remaining." },
+                { "rep": 14, "say": "Last repetition." },
+                { "rep": 15, "say": "And relax." }
+            ]
+        }
+    },
+    "spine_articulation_bridge": {
+        "name": "Spine Articulation Bridge",
+        "description": "A controlled bridge that trains sequential spinal movement and posterior chain strength.",
+        "explanation": [
+            "Lie on your back with knees bent.",
+            "Place your feet hip width apart.",
+            "Rest your arms beside the body.",
+            "Press through the feet.",
+            "Lift the hips slowly.",
+            "Roll the spine off the mat one bone at a time.",
+            "At the top, squeeze the glutes gently.",
+            "Then slowly roll the spine back down."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 6,
+            "events": [
+                { "rep": 1, "say": "Lift the hips." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Lower down and relax." }
+            ]
+        }
+    },
+    "the_hundred": {
+        "name": "The Hundred",
+        "description": "A classic Pilates warm-up that builds core endurance and breathing coordination.",
+        "explanation": [
+            "Lift the head and shoulders.",
+            "Extend the arms forward.",
+            "Lift the legs into tabletop.",
+            "Begin small arm pumps.",
+            "Inhale for five pumps.",
+            "Exhale for five pumps.",
+            "Keep the stomach muscles tight."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 2.8,
+            "events": [
+                { "rep": 1, "say": "Begin pumping." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "Last breathing cycle." },
+                { "rep": 10, "say": "Stop pumping and rest." }
+            ]
+        }
+    },
+    "bridge_march": {
+        "name": "Bridge March",
+        "description": "A single-leg stability challenge performed in the bridge position.",
+        "explanation": [
+            "Lift your hips into a bridge.",
+            "Keep the pelvis level.",
+            "Lift one foot slightly from the floor.",
+            "Lower the foot.",
+            "Lift the other foot.",
+            "Avoid rocking the hips.",
+            "Move slowly and stay stable."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 3,
+            "events": [
+                { "rep": 1, "say": "Begin marching." },
+                { "rep": 10, "say": "Halfway." },
+                { "rep": 18, "say": "Two repetitions remaining." },
+                { "rep": 20, "say": "Lower the hips." }
+            ]
+        }
+    },
+    "swimming": {
+        "name": "Swimming",
+        "description": "A prone back extension exercise that strengthens the posterior chain with alternating arm and leg movements.",
+        "explanation": [
+            "Lie on your stomach.",
+            "Extend the arms forward.",
+            "Extend the legs behind you.",
+            "Lift the opposite arm and leg.",
+            "Alternate sides in a gentle fluttering motion.",
+            "Keep the neck long.",
+            "Keep the stomach muscles engaged."
+        ],
+        "timing": {
+            "duration_seconds": 45,
+            "events": [
+                { "t": 0, "say": "Begin swimming." },
+                { "t": 20, "say": "Keep alternating." },
+                { "t": 35, "say": "Ten seconds remaining." },
+                { "t": 40, "countdown": 5 },
+                { "t": 45, "say": "Rest." }
+            ]
+        }
+    },
+    "dead_bug_activation": {
+        "name": "Dead Bug Activation",
+        "description": "A slower, more deliberate dead bug variation focused on deep core activation.",
+        "explanation": [
+            "Lie on your back.",
+            "Lift both legs into tabletop.",
+            "Knees stay above the hips.",
+            "Raise both arms toward the ceiling.",
+            "Slowly extend one arm overhead.",
+            "At the same time lower the opposite leg.",
+            "Keep the lower back stable on the floor.",
+            "Return to the starting position.",
+            "Switch sides."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 3,
+            "events": [
+                { "rep": 1, "say": "Begin alternating sides." },
+                { "rep": 10, "say": "Halfway." },
+                { "rep": 18, "say": "Two repetitions remaining." },
+                { "rep": 20, "say": "Relax." }
+            ]
+        }
+    },
+    "single_leg_stretch": {
+        "name": "Single Leg Stretch",
+        "description": "A dynamic Pilates abdominal exercise alternating knee pulls while the upper body stays lifted.",
+        "explanation": [
+            "Lie on your back.",
+            "Lift the head and shoulders.",
+            "Bring one knee toward the chest.",
+            "Extend the other leg forward.",
+            "Hold the bent knee lightly.",
+            "Switch legs in a smooth motion.",
+            "Keep the core tight.",
+            "Keep the pelvis stable."
+        ],
+        "timing": {
+            "repetitions": 24,
+            "rep_interval_seconds": 2,
+            "events": [
+                { "rep": 1, "say": "Begin switching legs." },
+                { "rep": 12, "say": "Halfway." },
+                { "rep": 22, "say": "Two more repetitions." },
+                { "rep": 24, "say": "Rest." }
+            ]
+        }
+    },
+    "double_leg_stretch": {
+        "name": "Double Leg Stretch",
+        "description": "A Pilates exercise combining a full-body reach with a knee hug to challenge core control.",
+        "explanation": [
+            "Lie on your back.",
+            "Lift the head and shoulders.",
+            "Bring both knees toward the chest.",
+            "Hold the knees with your hands.",
+            "Extend the arms and legs away from the body.",
+            "Reach long through fingers and toes.",
+            "Circle the arms outward.",
+            "Return and hug the knees again."
+        ],
+        "timing": {
+            "repetitions": 15,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Start extending." },
+                { "rep": 8, "say": "Halfway." },
+                { "rep": 14, "say": "Last repetition." },
+                { "rep": 15, "say": "Relax." }
+            ]
+        }
+    },
+    "hollow_hold": {
+        "name": "Hollow Hold",
+        "description": "An isometric core exercise that builds anterior chain tension and lumbar stability.",
+        "explanation": [
+            "Lie on your back.",
+            "Extend both legs forward.",
+            "Reach the arms overhead.",
+            "Lift the head and shoulders.",
+            "Engage the stomach muscles.",
+            "Keep the lower back close to the floor.",
+            "Hold the body in a shallow curve."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "events": [
+                { "t": 0, "say": "Hold the position." },
+                { "t": 20, "say": "Ten seconds remaining." },
+                { "t": 25, "countdown": 5 },
+                { "t": 30, "say": "Relax." }
+            ]
+        }
+    },
+    "single_leg_bridge": {
+        "name": "Single Leg Bridge",
+        "description": "A unilateral bridge variation that increases glute and hamstring demand.",
+        "explanation": [
+            "Lie on your back.",
+            "Bend your knees.",
+            "Place the feet flat on the floor.",
+            "Lift one leg into the air.",
+            "Press through the grounded foot.",
+            "Lift the hips into a bridge.",
+            "Keep the pelvis level.",
+            "Lower the hips slowly."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 5,
+            "events": [
+                { "rep": 1, "say": "Lift the hips." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Lower down." }
+            ]
+        }
+    },
+    "side_lying_leg_lift": {
+        "name": "Side Lying Leg Lift",
+        "description": "A hip abductor strengthening exercise performed lying on the side.",
+        "explanation": [
+            "Lie on your side.",
+            "Stack your legs.",
+            "Support your head with your arm.",
+            "Lift the top leg upward.",
+            "Use the outer hip muscles.",
+            "Lower the leg slowly.",
+            "Keep the hips stacked."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 2,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Lift the leg." },
+                { "rep": 10, "say": "Halfway." },
+                { "rep": 18, "say": "Two more repetitions." }
+            ]
+        }
+    },
+    "clamshells": {
+        "name": "Clamshells",
+        "description": "A side-lying exercise targeting the gluteus medius through external hip rotation.",
+        "explanation": [
+            "Lie on your side.",
+            "Bend the knees.",
+            "Keep the feet together.",
+            "Lift the top knee upward.",
+            "Keep the pelvis still.",
+            "Lower the knee slowly.",
+            "Focus on the outer hip muscles."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 2,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Lift the knee." },
+                { "rep": 10, "say": "Halfway." },
+                { "rep": 18, "say": "Two more repetitions." }
+            ]
+        }
+    },
+    "prone_back_extension": {
+        "name": "Prone Back Extension",
+        "description": "A gentle exercise to strengthen the erector spinae and improve spinal extension.",
+        "explanation": [
+            "Lie on your stomach.",
+            "Place your hands beside your shoulders.",
+            "Keep the legs relaxed.",
+            "Lift the chest slightly from the floor.",
+            "Use the muscles of the upper back.",
+            "Keep the neck long.",
+            "Lower slowly."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Lift the chest." },
+                { "rep": 6, "say": "Halfway." },
+                { "rep": 11, "say": "One more repetition." },
+                { "rep": 12, "say": "Relax." }
+            ]
+        }
+    },
+    "hamstring_walkouts": {
+        "name": "Hamstring Walkouts",
+        "description": "A bridge-based exercise that eccentrically loads the hamstrings through a heel walk.",
+        "explanation": [
+            "Start in a bridge position.",
+            "Lift the hips.",
+            "Slowly walk the heels away from the body.",
+            "Keep the hips lifted.",
+            "When the legs are almost straight, walk the heels back.",
+            "Keep the core engaged."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 6,
+            "events": [
+                { "rep": 1, "say": "Walk the heels forward." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Lower the hips." }
+            ]
+        }
+    },
+    "reverse_plank": {
+        "name": "Reverse Plank",
+        "description": "An anterior chain hold that opens the chest and strengthens the posterior body.",
+        "explanation": [
+            "Sit on the floor.",
+            "Extend the legs forward.",
+            "Place your hands behind you.",
+            "Press through the hands and heels.",
+            "Lift the hips.",
+            "Open the chest.",
+            "Keep the body in a straight line."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "events": [
+                { "t": 0, "say": "Hold the position." },
+                { "t": 20, "say": "Ten seconds remaining." },
+                { "t": 25, "countdown": 5 },
+                { "t": 30, "say": "Lower down." }
+            ]
+        }
+    },
+    "side_plank_with_leg_lift": {
+        "name": "Side Plank with Leg Lift",
+        "description": "A lateral stability exercise combining a side plank hold with a top leg lift.",
+        "explanation": [
+            "Lie on your side.",
+            "Place your elbow under your shoulder.",
+            "Lift your body into a side plank.",
+            "Stack the hips and shoulders.",
+            "Lift the top leg slightly.",
+            "Keep the body stable."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "sides": 2,
+            "events": [
+                { "t": 0, "say": "Hold the plank." },
+                { "t": 20, "say": "Ten seconds remaining." },
+                { "t": 25, "countdown": 5 },
+                { "t": 30, "say": "Lower down." }
+            ]
+        }
+    },
+    "pilates_saw": {
+        "name": "Pilates Saw",
+        "description": "A seated rotation exercise that stretches the spine and the backs of the legs.",
+        "explanation": [
+            "Sit upright.",
+            "Extend the legs wide.",
+            "Stretch both arms to the sides.",
+            "Rotate the torso.",
+            "Reach one hand toward the opposite foot.",
+            "Return to the center.",
+            "Switch sides."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Rotate and reach." },
+                { "rep": 6, "say": "Halfway." },
+                { "rep": 11, "say": "Last repetition." },
+                { "rep": 12, "say": "Relax." }
+            ]
+        }
+    },
+    "bird_dog": {
+        "name": "Bird Dog",
+        "description": "A quadruped balance exercise that trains spinal stability with opposite limb extension.",
+        "explanation": [
+            "Move onto hands and knees.",
+            "Place the hands under the shoulders.",
+            "Place the knees under the hips.",
+            "Extend one arm forward.",
+            "Extend the opposite leg back.",
+            "Hold briefly.",
+            "Return and switch sides."
+        ],
+        "timing": {
+            "repetitions": 16,
+            "rep_interval_seconds": 3,
+            "events": [
+                { "rep": 1, "say": "Extend and hold." },
+                { "rep": 8, "say": "Halfway." },
+                { "rep": 15, "say": "Last repetition." },
+                { "rep": 16, "say": "Relax." }
+            ]
+        }
+    },
+    "hip_flexor_lunge_stretch": {
+        "name": "Hip Flexor Lunge Stretch",
+        "description": "A kneeling lunge stretch targeting the hip flexors and iliopsoas.",
+        "explanation": [
+            "Step one foot forward into a lunge.",
+            "Lower the back knee to the floor.",
+            "Place the hands on the front thigh.",
+            "Gently push the hips forward.",
+            "Feel the stretch in the front of the hip.",
+            "Keep the chest upright."
+        ],
+        "timing": {
+            "duration_seconds": 45,
+            "sides": 2,
+            "events": [
+                { "t": 0, "say": "Hold the stretch." },
+                { "t": 35, "say": "Ten seconds remaining." },
+                { "t": 40, "countdown": 5 }
+            ]
+        }
+    },
+    "pidgeon_stretch": {
+        "name": "Pigeon Stretch",
+        "description": "A deep hip opener targeting the glutes and external hip rotators.",
+        "explanation": [
+            "Bring one knee forward.",
+            "Extend the other leg behind you.",
+            "Lower the hips toward the floor.",
+            "Lean forward slowly.",
+            "Relax into the stretch.",
+            "Feel the stretch in the glutes."
+        ],
+        "timing": {
+            "duration_seconds": 60,
+            "sides": 2,
+            "events": [
+                { "t": 0, "say": "Hold the stretch." },
+                { "t": 50, "say": "Ten seconds remaining." },
+                { "t": 55, "countdown": 5 }
+            ]
+        }
+    },
+    "hamstring_stretch": {
+        "name": "Hamstring Stretch",
+        "description": "A seated stretch for the hamstrings emphasising a long, neutral spine.",
+        "explanation": [
+            "Sit upright.",
+            "Extend one leg forward.",
+            "Reach toward the foot.",
+            "Keep the spine long.",
+            "Feel the stretch in the back of the leg."
+        ],
+        "timing": {
+            "duration_seconds": 40,
+            "sides": 2,
+            "events": [
+                { "t": 0, "say": "Hold the stretch." },
+                { "t": 30, "say": "Ten seconds remaining." },
+                { "t": 35, "countdown": 5 }
+            ]
+        }
+    },
+    "thoracic_rotation": {
+        "name": "Thoracic Rotation",
+        "description": "A mobility exercise to improve rotation through the upper and mid back.",
+        "explanation": [
+            "Sit or kneel comfortably.",
+            "Keep the hips stable.",
+            "Rotate the upper body slowly.",
+            "Open the chest to one side.",
+            "Return to the center.",
+            "Switch sides."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 3,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Rotate slowly." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "Last repetition." },
+                { "rep": 10, "say": "Relax." }
+            ]
+        }
+    },
+    "childs_pose": {
+        "name": "Child's Pose",
+        "description": "A restorative resting position that gently stretches the lower back, hips, and shoulders.",
+        "explanation": [
+            "Kneel on the floor.",
+            "Sit back onto your heels.",
+            "Stretch your arms forward.",
+            "Rest the forehead on the mat.",
+            "Relax the shoulders.",
+            "Breathe slowly."
+        ],
+        "timing": {
+            "duration_seconds": 120,
+            "events": [
+                { "t": 0, "say": "Relax and breathe." },
+                { "t": 110, "say": "Ten seconds remaining." },
+                { "t": 115, "countdown": 5 },
+                { "t": 120, "say": "Slowly sit up." }
+            ]
+        }
+    },
+    "roll_up": {
+        "name": "Roll Up",
+        "description": "A classic Pilates spinal articulation exercise that strengthens the abdominals through a full range of flexion.",
+        "explanation": [
+            "Lie on your back.",
+            "Extend the legs on the floor.",
+            "Reach the arms overhead.",
+            "Inhale to prepare.",
+            "Exhale and peel the spine off the mat.",
+            "Reach forward toward the feet.",
+            "Keep the legs still.",
+            "Inhale at the top.",
+            "Exhale and roll back down slowly."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 6,
+            "events": [
+                { "rep": 1, "say": "Begin rolling up." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Roll down and relax." }
+            ]
+        }
+    },
+    "rolling_like_a_ball": {
+        "name": "Rolling Like a Ball",
+        "description": "A spinal massage exercise that builds abdominal control and coordination.",
+        "explanation": [
+            "Sit near the front of the mat.",
+            "Bring the knees toward the chest.",
+            "Hold the shins.",
+            "Round the spine into a C curve.",
+            "Lift the feet slightly from the floor.",
+            "Inhale and roll back onto the shoulder blades.",
+            "Exhale and roll forward.",
+            "Balance without touching the feet down.",
+            "Keep the head off the floor when rolling back."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Begin rolling." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Balance and rest." }
+            ]
+        }
+    },
+    "crisscross": {
+        "name": "Crisscross",
+        "description": "A Pilates oblique exercise performed with the upper body lifted and legs in tabletop.",
+        "explanation": [
+            "Lie on your back.",
+            "Lift the head and shoulders.",
+            "Bring both knees into tabletop.",
+            "Place your hands behind your head.",
+            "Rotate one shoulder toward the opposite knee.",
+            "Extend the other leg forward.",
+            "Switch sides in a controlled rhythm.",
+            "Keep the elbows wide.",
+            "Avoid pulling on the neck."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 2,
+            "events": [
+                { "rep": 1, "say": "Begin rotating." },
+                { "rep": 10, "say": "Halfway." },
+                { "rep": 18, "say": "Two more repetitions." },
+                { "rep": 20, "say": "Rest." }
+            ]
+        }
+    },
+    "spine_stretch_forward": {
+        "name": "Spine Stretch Forward",
+        "description": "A seated spinal flexion exercise that lengthens the back and stretches the hamstrings.",
+        "explanation": [
+            "Sit upright with the legs extended.",
+            "Open the legs slightly wider than hip width.",
+            "Flex the feet.",
+            "Reach the arms forward.",
+            "Inhale to prepare.",
+            "Exhale and round the spine forward.",
+            "Reach the hands toward the feet.",
+            "Keep the hips grounded.",
+            "Inhale and stack the spine back to upright."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 5,
+            "events": [
+                { "rep": 1, "say": "Reach forward." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Sit tall and relax." }
+            ]
+        }
+    },
+    "leg_circles": {
+        "name": "Leg Circles",
+        "description": "A supine hip mobility exercise that stabilises the pelvis while one leg draws circles.",
+        "explanation": [
+            "Lie on your back.",
+            "Extend both legs on the floor.",
+            "Lift one leg toward the ceiling.",
+            "Keep the hips stable.",
+            "Draw a small circle with the leg.",
+            "Cross the leg slightly over the midline.",
+            "Circle down, out, and back up.",
+            "Keep the lower back still.",
+            "Reverse the direction after each set."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 3,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Begin circling." },
+                { "rep": 5, "say": "Reverse the direction." },
+                { "rep": 9, "say": "Last circle." },
+                { "rep": 10, "say": "Lower the leg." }
+            ]
+        }
+    },
+    "chest_lift": {
+        "name": "Chest Lift",
+        "description": "A fundamental Pilates abdominal exercise that trains spinal flexion with breath coordination.",
+        "explanation": [
+            "Lie on your back.",
+            "Bend the knees.",
+            "Place the feet flat on the floor.",
+            "Place your hands behind your head.",
+            "Keep the elbows wide.",
+            "Exhale and lift the head and shoulders.",
+            "Hold at the top briefly.",
+            "Inhale and lower slowly.",
+            "Avoid pulling on the neck."
+        ],
+        "timing": {
+            "repetitions": 15,
+            "rep_interval_seconds": 3,
+            "events": [
+                { "rep": 1, "say": "Lift and hold." },
+                { "rep": 8, "say": "Halfway." },
+                { "rep": 14, "say": "Last repetition." },
+                { "rep": 15, "say": "Lower down and relax." }
+            ]
+        }
+    },
+    "plank": {
+        "name": "Plank",
+        "description": "A full-body isometric hold that builds core, shoulder, and posterior chain endurance.",
+        "explanation": [
+            "Move onto your hands and toes.",
+            "Place the hands under the shoulders.",
+            "Extend the legs behind you.",
+            "Keep the body in a straight line.",
+            "Engage the stomach muscles.",
+            "Keep the hips level.",
+            "Breathe steadily."
+        ],
+        "timing": {
+            "duration_seconds": 45,
+            "events": [
+                { "t": 0, "say": "Hold the plank." },
+                { "t": 20, "say": "Keep breathing." },
+                { "t": 35, "say": "Ten seconds remaining." },
+                { "t": 40, "countdown": 5 },
+                { "t": 45, "say": "Lower down." }
+            ]
+        }
+    },
+    "side_kick": {
+        "name": "Side Kick",
+        "description": "A side-lying hip exercise that challenges pelvic stability through dynamic leg movement.",
+        "explanation": [
+            "Lie on your side.",
+            "Stack the hips and shoulders.",
+            "Support your head with one hand.",
+            "Place the other hand on the floor in front.",
+            "Lift the top leg to hip height.",
+            "Kick the leg forward with control.",
+            "Swing the leg back past the hip.",
+            "Keep the pelvis still.",
+            "Move from the hip, not the back."
+        ],
+        "timing": {
+            "repetitions": 16,
+            "rep_interval_seconds": 3,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Begin kicking." },
+                { "rep": 8, "say": "Halfway." },
+                { "rep": 15, "say": "Last repetition." },
+                { "rep": 16, "say": "Lower the leg." }
+            ]
+        }
+    },
+    "cat_cow": {
+        "name": "Cat Cow",
+        "description": "A quadruped spinal mobility exercise that alternates flexion and extension to warm up the spine.",
+        "explanation": [
+            "Move onto hands and knees.",
+            "Place the hands under the shoulders.",
+            "Place the knees under the hips.",
+            "Inhale and drop the belly toward the floor.",
+            "Lift the tailbone and chest.",
+            "Exhale and round the spine upward.",
+            "Tuck the tailbone.",
+            "Drop the head gently.",
+            "Move smoothly between the two positions."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Begin moving." },
+                { "rep": 6, "say": "Halfway." },
+                { "rep": 11, "say": "Last repetition." },
+                { "rep": 12, "say": "Return to neutral." }
+            ]
+        }
+    },
+    "teaser_prep": {
+        "name": "Teaser Prep",
+        "description": "A preparatory version of the Pilates Teaser that builds the strength needed for the full exercise.",
+        "explanation": [
+            "Lie on your back.",
+            "Bend the knees to tabletop.",
+            "Reach the arms toward the ceiling.",
+            "Exhale and roll the upper body up.",
+            "Reach the arms parallel to the thighs.",
+            "Hold briefly at the top.",
+            "Inhale.",
+            "Exhale and roll back down slowly.",
+            "Keep the legs still."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 6,
+            "events": [
+                { "rep": 1, "say": "Roll up." },
+                { "rep": 4, "say": "Halfway." },
+                { "rep": 7, "say": "One more repetition." },
+                { "rep": 8, "say": "Roll down and rest." }
+            ]
+        }
+    },
+    "scissors": {
+        "name": "Scissors",
+        "description": "A supine Pilates exercise that challenges hamstring flexibility and core stability with alternating leg pulls.",
+        "explanation": [
+            "Lie on your back.",
+            "Lift the head and shoulders.",
+            "Extend both legs toward the ceiling.",
+            "Pull one leg toward you with both hands.",
+            "Lower the other leg toward the floor.",
+            "Switch legs with a quick, controlled pulse.",
+            "Keep the pelvis stable.",
+            "Keep the upper body lifted."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 2,
+            "events": [
+                { "rep": 1, "say": "Begin switching." },
+                { "rep": 10, "say": "Halfway." },
+                { "rep": 18, "say": "Two more repetitions." },
+                { "rep": 20, "say": "Rest." }
+            ]
+        }
+    },
+    "shoulder_bridge": {
+        "name": "Shoulder Bridge",
+        "description": "A Pilates bridge variation with a leg extension that challenges hip stability and hamstring strength.",
+        "explanation": [
+            "Lie on your back with knees bent.",
+            "Lift the hips into a bridge.",
+            "Hold the pelvis steady.",
+            "Extend one leg toward the ceiling.",
+            "Lower the leg toward the floor.",
+            "Lift it back up.",
+            "Keep the hips level throughout.",
+            "Lower the leg and switch sides."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 4,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Extend the leg." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "Last repetition." },
+                { "rep": 10, "say": "Lower the hips." }
+            ]
+        }
+    },
+    "seal": {
+        "name": "Seal",
+        "description": "A rolling exercise that massages the spine and develops balance and coordination.",
+        "explanation": [
+            "Sit near the front of the mat.",
+            "Open the knees wide.",
+            "Thread the arms between the legs.",
+            "Hold the outside of the ankles.",
+            "Round the spine.",
+            "Clap the feet together three times.",
+            "Roll back onto the shoulder blades.",
+            "Clap the feet three times at the top.",
+            "Roll forward and balance."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 5,
+            "events": [
+                { "rep": 1, "say": "Begin rolling." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "Last repetition." },
+                { "rep": 10, "say": "Balance and rest." }
+            ]
+        }
+    },
+    "open_leg_rocker": {
+        "name": "Open Leg Rocker",
+        "description": "A rolling balance exercise that strengthens the abdominals and stretches the hamstrings.",
+        "explanation": [
+            "Sit upright.",
+            "Hold the outside of the ankles.",
+            "Extend the legs into a wide V shape.",
+            "Balance on the sit bones.",
+            "Inhale and roll back.",
+            "Keep the legs extended.",
+            "Exhale and roll up to balance.",
+            "Hold at the top before repeating."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 5,
+            "events": [
+                { "rep": 1, "say": "Roll back." },
+                { "rep": 4, "say": "Halfway." },
+                { "rep": 7, "say": "One more repetition." },
+                { "rep": 8, "say": "Balance and rest." }
+            ]
+        }
+    },
+    "mermaid_stretch": {
+        "name": "Mermaid Stretch",
+        "description": "A seated lateral stretch that lengthens the side body and improves spinal mobility.",
+        "explanation": [
+            "Sit with both legs folded to one side.",
+            "Extend one arm overhead.",
+            "Reach the arm toward the opposite side.",
+            "Feel the stretch along the side body.",
+            "Keep both hips grounded.",
+            "Return to the center.",
+            "Switch sides."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 5,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Reach and stretch." },
+                { "rep": 4, "say": "Halfway." },
+                { "rep": 7, "say": "Last repetition." },
+                { "rep": 8, "say": "Relax." }
+            ]
+        }
+    },
+    "swan_dive_prep": {
+        "name": "Swan Dive Prep",
+        "description": "A prone extension exercise that builds upper back strength and prepares for the full Swan Dive.",
+        "explanation": [
+            "Lie on your stomach.",
+            "Place the hands under the shoulders.",
+            "Keep the legs together.",
+            "Press into the hands slightly.",
+            "Lift the head and chest.",
+            "Extend through the upper back.",
+            "Keep the hips on the floor.",
+            "Lower slowly."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 5,
+            "events": [
+                { "rep": 1, "say": "Lift the chest." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Lower down and relax." }
+            ]
+        }
+    },
+    "heel_beats": {
+        "name": "Heel Beats",
+        "description": "A prone exercise that strengthens the glutes and inner thighs with small rhythmic leg movements.",
+        "explanation": [
+            "Lie on your stomach.",
+            "Rest the forehead on the hands.",
+            "Extend the legs behind you.",
+            "Lift both legs slightly from the floor.",
+            "Beat the heels together quickly.",
+            "Keep the legs straight.",
+            "Engage the glutes.",
+            "Keep the lower back relaxed."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "events": [
+                { "t": 0, "say": "Begin beating." },
+                { "t": 15, "say": "Halfway." },
+                { "t": 20, "say": "Ten seconds remaining." },
+                { "t": 25, "countdown": 5 },
+                { "t": 30, "say": "Lower the legs." }
+            ]
+        }
+    },
+    "kneeling_side_kick": {
+        "name": "Kneeling Side Kick",
+        "description": "A kneeling balance exercise that challenges lateral stability while moving the top leg.",
+        "explanation": [
+            "Kneel upright.",
+            "Lean to one side and place the hand on the floor.",
+            "Extend the opposite leg out to the side.",
+            "Place the other hand behind the head.",
+            "Lift the extended leg to hip height.",
+            "Kick the leg forward.",
+            "Swing the leg back.",
+            "Keep the torso still."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 3,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Begin kicking." },
+                { "rep": 6, "say": "Halfway." },
+                { "rep": 11, "say": "Last repetition." },
+                { "rep": 12, "say": "Return to kneeling." }
+            ]
+        }
+    },
+    "toe_taps": {
+        "name": "Toe Taps",
+        "description": "A supine core exercise that maintains tabletop while alternating lowering one foot to the floor.",
+        "explanation": [
+            "Lie on your back.",
+            "Lift both legs into tabletop.",
+            "Keep the knees bent at ninety degrees.",
+            "Lower one foot toward the floor.",
+            "Tap the toe lightly on the mat.",
+            "Return to tabletop.",
+            "Switch legs.",
+            "Keep the lower back stable."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 2,
+            "events": [
+                { "rep": 1, "say": "Begin tapping." },
+                { "rep": 10, "say": "Halfway." },
+                { "rep": 18, "say": "Two more repetitions." },
+                { "rep": 20, "say": "Rest." }
+            ]
+        }
+    },
+    "side_lying_inner_thigh_lift": {
+        "name": "Side Lying Inner Thigh Lift",
+        "description": "A side-lying exercise that targets the inner thigh by lifting the bottom leg.",
+        "explanation": [
+            "Lie on your side.",
+            "Cross the top leg over and place the foot flat on the floor.",
+            "Extend the bottom leg long.",
+            "Lift the bottom leg upward.",
+            "Use the inner thigh muscles.",
+            "Lower the leg slowly.",
+            "Keep the hips stacked."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 2,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Lift the leg." },
+                { "rep": 10, "say": "Halfway." },
+                { "rep": 18, "say": "Two more repetitions." },
+                { "rep": 20, "say": "Lower and switch." }
+            ]
+        }
+    },
+    "quadruped_hip_circles": {
+        "name": "Quadruped Hip Circles",
+        "description": "A hands-and-knees exercise that mobilises the hip joint through controlled circular movements.",
+        "explanation": [
+            "Move onto hands and knees.",
+            "Place the hands under the shoulders.",
+            "Place the knees under the hips.",
+            "Lift one knee slightly from the floor.",
+            "Draw a circle with the knee.",
+            "Keep the pelvis stable.",
+            "Reverse the direction after each set."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 3,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Begin circling." },
+                { "rep": 5, "say": "Reverse the direction." },
+                { "rep": 9, "say": "Last circle." },
+                { "rep": 10, "say": "Lower the knee." }
+            ]
+        }
+    },
+    "standing_roll_down": {
+        "name": "Standing Roll Down",
+        "description": "A standing spinal articulation exercise that releases tension in the back and hamstrings.",
+        "explanation": [
+            "Stand tall with feet hip width apart.",
+            "Soften the knees slightly.",
+            "Drop the chin toward the chest.",
+            "Roll down through the spine.",
+            "Let the arms hang heavy.",
+            "Reach toward the floor.",
+            "Pause at the bottom.",
+            "Roll back up one bone at a time.",
+            "Stack the head last."
+        ],
+        "timing": {
+            "repetitions": 6,
+            "rep_interval_seconds": 8,
+            "events": [
+                { "rep": 1, "say": "Roll down slowly." },
+                { "rep": 3, "say": "Halfway." },
+                { "rep": 5, "say": "Last repetition." },
+                { "rep": 6, "say": "Stand tall and relax." }
+            ]
+        }
+    },
+    "teaser": {
+        "name": "Teaser",
+        "description": "The full Pilates Teaser combining a roll-up with extended legs to form a V shape at the top.",
+        "explanation": [
+            "Lie on your back.",
+            "Extend the legs at a diagonal.",
+            "Reach the arms overhead.",
+            "Exhale and roll the spine up.",
+            "Lift the legs simultaneously.",
+            "Reach the arms parallel to the legs.",
+            "Balance in a V shape on the sit bones.",
+            "Inhale at the top.",
+            "Exhale and roll back down with control."
+        ],
+        "timing": {
+            "repetitions": 6,
+            "rep_interval_seconds": 8,
+            "events": [
+                { "rep": 1, "say": "Roll up into the V." },
+                { "rep": 3, "say": "Halfway." },
+                { "rep": 5, "say": "One more repetition." },
+                { "rep": 6, "say": "Roll down and rest." }
+            ]
+        }
+    },
+    "roll_over": {
+        "name": "Roll Over",
+        "description": "An advanced Pilates exercise rolling the legs overhead to stretch the spine and hamstrings.",
+        "explanation": [
+            "Lie on your back.",
+            "Extend the legs toward the ceiling.",
+            "Press the arms into the floor.",
+            "Exhale and lift the hips.",
+            "Roll the legs overhead.",
+            "Keep the legs parallel to the floor.",
+            "Open the legs to shoulder width.",
+            "Flex the feet.",
+            "Roll the spine back down slowly.",
+            "Close the legs and repeat."
+        ],
+        "timing": {
+            "repetitions": 6,
+            "rep_interval_seconds": 8,
+            "events": [
+                { "rep": 1, "say": "Roll the legs over." },
+                { "rep": 3, "say": "Halfway." },
+                { "rep": 5, "say": "One more repetition." },
+                { "rep": 6, "say": "Lower down and rest." }
+            ]
+        }
+    },
+    "corkscrew": {
+        "name": "Corkscrew",
+        "description": "A spinal rotation exercise performed supine with the legs drawing circles to challenge oblique control.",
+        "explanation": [
+            "Lie on your back.",
+            "Extend both legs toward the ceiling.",
+            "Press the arms into the floor.",
+            "Keep the legs together.",
+            "Circle both legs to one side.",
+            "Sweep them down through the centre.",
+            "Circle up to the other side.",
+            "Keep the shoulders grounded.",
+            "Reverse the direction after each set."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 5,
+            "events": [
+                { "rep": 1, "say": "Begin circling." },
+                { "rep": 4, "say": "Reverse the direction." },
+                { "rep": 7, "say": "One more repetition." },
+                { "rep": 8, "say": "Lower the legs and rest." }
+            ]
+        }
+    },
+    "spine_twist": {
+        "name": "Spine Twist",
+        "description": "A seated rotation exercise that improves thoracic mobility and oblique engagement.",
+        "explanation": [
+            "Sit upright with the legs extended.",
+            "Keep the legs together.",
+            "Flex the feet.",
+            "Extend the arms out to the sides.",
+            "Inhale to prepare.",
+            "Exhale and rotate the torso to one side.",
+            "Pulse the rotation gently.",
+            "Inhale and return to the centre.",
+            "Exhale and rotate to the other side."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 3,
+            "events": [
+                { "rep": 1, "say": "Rotate and pulse." },
+                { "rep": 6, "say": "Halfway." },
+                { "rep": 11, "say": "Last repetition." },
+                { "rep": 12, "say": "Return to centre." }
+            ]
+        }
+    },
+    "neck_pull": {
+        "name": "Neck Pull",
+        "description": "An advanced roll-up variation with hands behind the head that demands greater abdominal strength.",
+        "explanation": [
+            "Lie on your back.",
+            "Extend the legs on the floor.",
+            "Place both hands behind the head.",
+            "Keep the elbows wide.",
+            "Exhale and roll the spine up.",
+            "Continue forward over the legs.",
+            "Inhale and sit tall.",
+            "Exhale and roll back down.",
+            "Articulate through each vertebra."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 7,
+            "events": [
+                { "rep": 1, "say": "Roll up." },
+                { "rep": 4, "say": "Halfway." },
+                { "rep": 7, "say": "One more repetition." },
+                { "rep": 8, "say": "Roll down and rest." }
+            ]
+        }
+    },
+    "bicycle": {
+        "name": "Bicycle",
+        "description": "A supine exercise with the hips elevated, performing a pedalling motion to stretch the hip flexors.",
+        "explanation": [
+            "Lie on your back.",
+            "Lift the hips overhead.",
+            "Support the lower back with the hands.",
+            "Extend one leg toward the ceiling.",
+            "Bend the other knee toward the floor.",
+            "Pedal the legs in a cycling motion.",
+            "Move slowly and with control.",
+            "Keep the elbows pressing into the mat."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 3,
+            "events": [
+                { "rep": 1, "say": "Begin pedalling." },
+                { "rep": 6, "say": "Halfway." },
+                { "rep": 11, "say": "Last repetition." },
+                { "rep": 12, "say": "Lower the hips down." }
+            ]
+        }
+    },
+    "hip_circles": {
+        "name": "Hip Circles",
+        "description": "A seated exercise balancing on the hands while the legs draw circles to challenge the core.",
+        "explanation": [
+            "Sit upright.",
+            "Place the hands on the floor behind you.",
+            "Lean back slightly.",
+            "Extend both legs forward and upward.",
+            "Keep the legs together.",
+            "Circle both legs to one side.",
+            "Sweep them down and around.",
+            "Return to the top.",
+            "Reverse the direction after each set."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Begin circling." },
+                { "rep": 4, "say": "Reverse the direction." },
+                { "rep": 7, "say": "One more circle." },
+                { "rep": 8, "say": "Lower the legs." }
+            ]
+        }
+    },
+    "swan_dive": {
+        "name": "Swan Dive",
+        "description": "An advanced prone rocking exercise that strengthens the entire posterior chain.",
+        "explanation": [
+            "Lie on your stomach.",
+            "Press up into a back extension.",
+            "Release the hands from the floor.",
+            "Rock forward onto the chest.",
+            "Lift the legs as the chest lowers.",
+            "Rock back and lift the chest.",
+            "Lower the legs as the chest rises.",
+            "Continue the rocking motion."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 3,
+            "events": [
+                { "rep": 1, "say": "Begin rocking." },
+                { "rep": 4, "say": "Halfway." },
+                { "rep": 7, "say": "One more repetition." },
+                { "rep": 8, "say": "Lower down and rest." }
+            ]
+        }
+    },
+    "single_leg_kick": {
+        "name": "Single Leg Kick",
+        "description": "A prone exercise that stretches the quadriceps and strengthens the hamstrings with a rhythmic kick.",
+        "explanation": [
+            "Lie on your stomach.",
+            "Prop yourself up on the forearms.",
+            "Keep the elbows under the shoulders.",
+            "Press the hips into the mat.",
+            "Kick one heel toward the glutes.",
+            "Pulse the kick twice.",
+            "Switch legs.",
+            "Keep the upper body lifted and stable."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 2,
+            "events": [
+                { "rep": 1, "say": "Begin kicking." },
+                { "rep": 10, "say": "Halfway." },
+                { "rep": 18, "say": "Two more repetitions." },
+                { "rep": 20, "say": "Rest." }
+            ]
+        }
+    },
+    "double_leg_kick": {
+        "name": "Double Leg Kick",
+        "description": "A prone exercise combining a hamstring curl with a back extension and arm reach.",
+        "explanation": [
+            "Lie on your stomach.",
+            "Turn the head to one side.",
+            "Clasp the hands behind the back.",
+            "Kick both heels toward the glutes three times.",
+            "Extend the arms back.",
+            "Lift the chest into a back extension.",
+            "Lower the chest and turn the head to the other side.",
+            "Repeat the kicks and extension."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 6,
+            "events": [
+                { "rep": 1, "say": "Kick and extend." },
+                { "rep": 4, "say": "Halfway." },
+                { "rep": 7, "say": "One more repetition." },
+                { "rep": 8, "say": "Lower down and rest." }
+            ]
+        }
+    },
+    "jackknife": {
+        "name": "Jackknife",
+        "description": "An advanced exercise combining a roll-over with a vertical hip lift for deep core work.",
+        "explanation": [
+            "Lie on your back.",
+            "Extend the legs toward the ceiling.",
+            "Press the arms into the floor.",
+            "Roll the legs overhead.",
+            "Then shoot the legs straight up.",
+            "Lift the hips as high as possible.",
+            "Balance on the upper back.",
+            "Roll the spine back down with control."
+        ],
+        "timing": {
+            "repetitions": 5,
+            "rep_interval_seconds": 8,
+            "events": [
+                { "rep": 1, "say": "Roll over and lift." },
+                { "rep": 3, "say": "Halfway." },
+                { "rep": 5, "say": "Roll down and rest." }
+            ]
+        }
+    },
+    "leg_pull_front": {
+        "name": "Leg Pull Front",
+        "description": "A plank exercise with alternating leg lifts to challenge core stability and hip extension.",
+        "explanation": [
+            "Move into a plank position.",
+            "Place the hands under the shoulders.",
+            "Keep the body in a straight line.",
+            "Lift one leg off the floor.",
+            "Rock back on the supporting foot.",
+            "Rock forward again.",
+            "Lower the leg.",
+            "Lift the other leg and repeat."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Lift the leg." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Lower down." }
+            ]
+        }
+    },
+    "leg_pull_back": {
+        "name": "Leg Pull Back",
+        "description": "A reverse plank exercise with alternating leg lifts that opens the chest and challenges the posterior chain.",
+        "explanation": [
+            "Sit with the legs extended.",
+            "Place the hands behind you.",
+            "Lift the hips into a reverse plank.",
+            "Keep the body in a straight line.",
+            "Lift one leg toward the ceiling.",
+            "Lower the leg.",
+            "Lift the other leg.",
+            "Keep the hips lifted throughout."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Lift the leg." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Lower the hips." }
+            ]
+        }
+    },
+    "side_bend": {
+        "name": "Side Bend",
+        "description": "A lateral stability exercise performed from a side-sitting position lifting into a full side plank arc.",
+        "explanation": [
+            "Sit on one hip with the legs folded.",
+            "Place the hand on the floor under the shoulder.",
+            "Press up into a side plank.",
+            "Reach the top arm overhead.",
+            "Arc the body into a rainbow shape.",
+            "Lower back to the starting position.",
+            "Keep the movement smooth."
+        ],
+        "timing": {
+            "repetitions": 6,
+            "rep_interval_seconds": 5,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Press up and arc." },
+                { "rep": 3, "say": "Halfway." },
+                { "rep": 5, "say": "One more repetition." },
+                { "rep": 6, "say": "Lower down." }
+            ]
+        }
+    },
+    "boomerang": {
+        "name": "Boomerang",
+        "description": "An advanced flowing exercise that combines a roll-over, teaser, and forward fold in one sequence.",
+        "explanation": [
+            "Sit upright with the legs extended.",
+            "Cross one ankle over the other.",
+            "Roll back over the shoulders.",
+            "Switch the crossing of the legs.",
+            "Roll up into a teaser position.",
+            "Balance briefly.",
+            "Clasp the hands behind the back.",
+            "Fold forward over the legs.",
+            "Release the hands and sit up."
+        ],
+        "timing": {
+            "repetitions": 6,
+            "rep_interval_seconds": 10,
+            "events": [
+                { "rep": 1, "say": "Roll back and switch." },
+                { "rep": 3, "say": "Halfway." },
+                { "rep": 5, "say": "One more repetition." },
+                { "rep": 6, "say": "Sit tall and rest." }
+            ]
+        }
+    },
+    "control_balance": {
+        "name": "Control Balance",
+        "description": "An advanced balance exercise holding one leg overhead while extending the other toward the ceiling.",
+        "explanation": [
+            "Lie on your back.",
+            "Roll the legs overhead.",
+            "Hold one ankle with both hands.",
+            "Extend the other leg straight up.",
+            "Keep the hips lifted.",
+            "Switch legs with control.",
+            "Pull the held leg gently toward you.",
+            "Maintain balance on the upper back."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Extend and hold." },
+                { "rep": 4, "say": "Halfway." },
+                { "rep": 7, "say": "One more repetition." },
+                { "rep": 8, "say": "Roll down slowly." }
+            ]
+        }
+    },
+    "rocking": {
+        "name": "Rocking",
+        "description": "An advanced prone exercise holding the ankles and rocking on the torso to open the chest and hips.",
+        "explanation": [
+            "Lie on your stomach.",
+            "Bend the knees.",
+            "Reach back and hold the ankles.",
+            "Lift the chest and thighs off the floor.",
+            "Rock forward onto the chest.",
+            "Rock back onto the thighs.",
+            "Keep the arms straight.",
+            "Use momentum from the breath."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 3,
+            "events": [
+                { "rep": 1, "say": "Begin rocking." },
+                { "rep": 4, "say": "Halfway." },
+                { "rep": 7, "say": "One more repetition." },
+                { "rep": 8, "say": "Release and rest." }
+            ]
+        }
+    },
+    "pilates_push_up": {
+        "name": "Pilates Push Up",
+        "description": "A standing-to-plank flow combining a roll-down, walk-out, push-ups, and a walk-back.",
+        "explanation": [
+            "Stand tall at the back of the mat.",
+            "Roll the spine down toward the floor.",
+            "Walk the hands forward into a plank.",
+            "Perform three push-ups.",
+            "Keep the elbows close to the body.",
+            "Walk the hands back toward the feet.",
+            "Roll the spine up to standing."
+        ],
+        "timing": {
+            "repetitions": 5,
+            "rep_interval_seconds": 12,
+            "events": [
+                { "rep": 1, "say": "Roll down and walk out." },
+                { "rep": 3, "say": "Halfway." },
+                { "rep": 5, "say": "Walk back and roll up." }
+            ]
+        }
+    },
+    "can_can": {
+        "name": "Can Can",
+        "description": "A seated exercise with a playful kick that challenges the obliques and hip flexors.",
+        "explanation": [
+            "Sit with the hands on the floor behind you.",
+            "Lean back slightly.",
+            "Bend both knees to one side.",
+            "Swing the knees to the other side.",
+            "Swing back to the first side.",
+            "Then kick both legs straight up.",
+            "Return to bent knees.",
+            "Repeat to the other side."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 5,
+            "events": [
+                { "rep": 1, "say": "Swing and kick." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Rest." }
+            ]
+        }
+    },
+    "pendulum": {
+        "name": "Pendulum",
+        "description": "A supine oblique exercise lowering both legs side to side like a pendulum.",
+        "explanation": [
+            "Lie on your back.",
+            "Extend both legs toward the ceiling.",
+            "Press the arms out to the sides.",
+            "Lower both legs to one side.",
+            "Keep the opposite shoulder grounded.",
+            "Use the obliques to return to centre.",
+            "Lower the legs to the other side.",
+            "Move slowly and with control."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Begin lowering." },
+                { "rep": 6, "say": "Halfway." },
+                { "rep": 11, "say": "Last repetition." },
+                { "rep": 12, "say": "Rest." }
+            ]
+        }
+    },
+    "kneeling_twist": {
+        "name": "Kneeling Twist",
+        "description": "A kneeling rotation exercise that builds oblique strength and thoracic mobility.",
+        "explanation": [
+            "Kneel upright with the knees hip width apart.",
+            "Extend the arms out to the sides.",
+            "Rotate the torso to one side.",
+            "Lean back slightly as you rotate.",
+            "Keep the hips facing forward.",
+            "Return to the upright position.",
+            "Rotate to the other side."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Rotate and lean." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "Last repetition." },
+                { "rep": 10, "say": "Return upright." }
+            ]
+        }
+    },
+    "side_lying_top_leg_circles": {
+        "name": "Side Lying Top Leg Circles",
+        "description": "A side-lying exercise drawing small circles with the top leg to improve hip mobility and stability.",
+        "explanation": [
+            "Lie on your side.",
+            "Stack the hips and shoulders.",
+            "Support the head with the bottom arm.",
+            "Lift the top leg to hip height.",
+            "Draw small circles forward.",
+            "Keep the pelvis stable.",
+            "Reverse the circles after each set."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 2,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Begin circling." },
+                { "rep": 5, "say": "Reverse the direction." },
+                { "rep": 9, "say": "Last circle." },
+                { "rep": 10, "say": "Lower the leg." }
+            ]
+        }
+    },
+    "side_lying_bicycle": {
+        "name": "Side Lying Bicycle",
+        "description": "A side-lying exercise pedalling the top leg forward and back to challenge hip stability.",
+        "explanation": [
+            "Lie on your side.",
+            "Stack the hips.",
+            "Support the head with the bottom arm.",
+            "Lift the top leg to hip height.",
+            "Kick the leg forward.",
+            "Bend the knee and draw it back.",
+            "Extend the leg behind you.",
+            "Reverse the pedalling motion.",
+            "Keep the pelvis still."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 4,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Begin pedalling." },
+                { "rep": 5, "say": "Reverse the direction." },
+                { "rep": 9, "say": "Last repetition." },
+                { "rep": 10, "say": "Lower the leg." }
+            ]
+        }
+    },
+    "thread_the_needle": {
+        "name": "Thread the Needle",
+        "description": "A quadruped thoracic rotation stretch that opens the upper back and shoulders.",
+        "explanation": [
+            "Move onto hands and knees.",
+            "Reach one arm under the body.",
+            "Slide the arm along the floor.",
+            "Lower the shoulder toward the mat.",
+            "Feel the rotation through the upper back.",
+            "Return to the starting position.",
+            "Switch sides."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 5,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Reach under and stretch." },
+                { "rep": 4, "say": "Halfway." },
+                { "rep": 7, "say": "One more repetition." },
+                { "rep": 8, "say": "Return to neutral." }
+            ]
+        }
+    },
+    "book_opening": {
+        "name": "Book Opening",
+        "description": "A side-lying thoracic rotation exercise that opens the chest and stretches the pectoral muscles.",
+        "explanation": [
+            "Lie on your side with the knees bent.",
+            "Stack the arms in front of the chest.",
+            "Open the top arm toward the ceiling.",
+            "Continue rotating until the arm reaches the other side.",
+            "Follow the hand with the eyes.",
+            "Keep both knees together.",
+            "Return the arm slowly.",
+            "Breathe deeply throughout."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 5,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Open the arm." },
+                { "rep": 4, "say": "Halfway." },
+                { "rep": 7, "say": "One more repetition." },
+                { "rep": 8, "say": "Return and switch." }
+            ]
+        }
+    },
+    "supine_spinal_twist": {
+        "name": "Supine Spinal Twist",
+        "description": "A gentle rotational stretch performed lying on the back to release the lower back and obliques.",
+        "explanation": [
+            "Lie on your back.",
+            "Bend both knees.",
+            "Extend the arms out to the sides.",
+            "Lower both knees to one side.",
+            "Keep both shoulders on the floor.",
+            "Turn the head to the opposite side.",
+            "Hold and breathe.",
+            "Return to the centre and switch sides."
+        ],
+        "timing": {
+            "duration_seconds": 45,
+            "sides": 2,
+            "events": [
+                { "t": 0, "say": "Lower the knees and hold." },
+                { "t": 35, "say": "Ten seconds remaining." },
+                { "t": 40, "countdown": 5 }
+            ]
+        }
+    },
+    "figure_four_stretch": {
+        "name": "Figure Four Stretch",
+        "description": "A supine glute and piriformis stretch with one ankle crossed over the opposite knee.",
+        "explanation": [
+            "Lie on your back.",
+            "Bend both knees.",
+            "Cross one ankle over the opposite knee.",
+            "Lift the bottom foot from the floor.",
+            "Hold behind the bottom thigh.",
+            "Gently pull the legs toward the chest.",
+            "Feel the stretch in the outer hip.",
+            "Keep the head and shoulders on the floor."
+        ],
+        "timing": {
+            "duration_seconds": 45,
+            "sides": 2,
+            "events": [
+                { "t": 0, "say": "Hold the stretch." },
+                { "t": 35, "say": "Ten seconds remaining." },
+                { "t": 40, "countdown": 5 }
+            ]
+        }
+    },
+    "forearm_plank": {
+        "name": "Forearm Plank",
+        "description": "An isometric core hold on the forearms that builds deep abdominal and shoulder endurance.",
+        "explanation": [
+            "Lower onto the forearms.",
+            "Place the elbows under the shoulders.",
+            "Extend the legs behind you.",
+            "Lift the body off the floor.",
+            "Keep the body in a straight line.",
+            "Engage the stomach muscles.",
+            "Breathe steadily."
+        ],
+        "timing": {
+            "duration_seconds": 45,
+            "events": [
+                { "t": 0, "say": "Hold the plank." },
+                { "t": 20, "say": "Keep breathing." },
+                { "t": 35, "say": "Ten seconds remaining." },
+                { "t": 40, "countdown": 5 },
+                { "t": 45, "say": "Lower down." }
+            ]
+        }
+    },
+    "plank_to_pike": {
+        "name": "Plank to Pike",
+        "description": "A dynamic exercise transitioning from plank to an inverted V to challenge core and shoulder stability.",
+        "explanation": [
+            "Start in a plank position.",
+            "Keep the hands under the shoulders.",
+            "Exhale and lift the hips toward the ceiling.",
+            "Press the chest toward the thighs.",
+            "Form an inverted V shape.",
+            "Inhale and return to plank.",
+            "Move with control."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Lift the hips." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Lower down." }
+            ]
+        }
+    },
+    "shoulder_taps": {
+        "name": "Shoulder Taps",
+        "description": "A plank-based anti-rotation exercise alternating hand-to-shoulder taps.",
+        "explanation": [
+            "Start in a plank position.",
+            "Keep the feet slightly wider than hip width.",
+            "Lift one hand and tap the opposite shoulder.",
+            "Return the hand to the floor.",
+            "Tap with the other hand.",
+            "Avoid rocking the hips.",
+            "Move slowly and stay stable."
+        ],
+        "timing": {
+            "repetitions": 20,
+            "rep_interval_seconds": 2,
+            "events": [
+                { "rep": 1, "say": "Begin tapping." },
+                { "rep": 10, "say": "Halfway." },
+                { "rep": 18, "say": "Two more repetitions." },
+                { "rep": 20, "say": "Lower down." }
+            ]
+        }
+    },
+    "donkey_kicks": {
+        "name": "Donkey Kicks",
+        "description": "A quadruped glute exercise pressing one foot toward the ceiling with a bent knee.",
+        "explanation": [
+            "Move onto hands and knees.",
+            "Place the hands under the shoulders.",
+            "Keep the knee bent at ninety degrees.",
+            "Lift one leg toward the ceiling.",
+            "Press through the heel.",
+            "Squeeze the glute at the top.",
+            "Lower the knee slowly.",
+            "Keep the hips level."
+        ],
+        "timing": {
+            "repetitions": 15,
+            "rep_interval_seconds": 2,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Press the heel up." },
+                { "rep": 8, "say": "Halfway." },
+                { "rep": 14, "say": "Last repetition." },
+                { "rep": 15, "say": "Lower and switch." }
+            ]
+        }
+    },
+    "fire_hydrant": {
+        "name": "Fire Hydrant",
+        "description": "A quadruped hip abduction exercise that targets the gluteus medius and outer hip.",
+        "explanation": [
+            "Move onto hands and knees.",
+            "Place the hands under the shoulders.",
+            "Keep the knee bent at ninety degrees.",
+            "Lift one knee out to the side.",
+            "Raise the knee to hip height.",
+            "Lower the knee slowly.",
+            "Keep the pelvis stable.",
+            "Avoid shifting to the supporting side."
+        ],
+        "timing": {
+            "repetitions": 15,
+            "rep_interval_seconds": 2,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Lift the knee." },
+                { "rep": 8, "say": "Halfway." },
+                { "rep": 14, "say": "Last repetition." },
+                { "rep": 15, "say": "Lower and switch." }
+            ]
+        }
+    },
+    "superman": {
+        "name": "Superman",
+        "description": "A prone exercise lifting all four limbs simultaneously to strengthen the entire posterior chain.",
+        "explanation": [
+            "Lie on your stomach.",
+            "Extend the arms forward.",
+            "Extend the legs behind you.",
+            "Lift both arms and both legs at the same time.",
+            "Keep the neck in line with the spine.",
+            "Hold briefly at the top.",
+            "Lower everything slowly.",
+            "Keep the stomach muscles engaged."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Lift and hold." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Lower down and rest." }
+            ]
+        }
+    },
+    "lower_lift": {
+        "name": "Lower Lift",
+        "description": "A supine lower abdominal exercise lowering and lifting both legs with the upper body still.",
+        "explanation": [
+            "Lie on your back.",
+            "Place the hands under the hips.",
+            "Extend both legs toward the ceiling.",
+            "Lower both legs slowly toward the floor.",
+            "Stop before the lower back lifts.",
+            "Lift the legs back to the start.",
+            "Keep the movement controlled.",
+            "Keep the lower back on the mat."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 5,
+            "events": [
+                { "rep": 1, "say": "Lower the legs." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Rest." }
+            ]
+        }
+    },
+    "prone_t_raise": {
+        "name": "Prone T Raise",
+        "description": "A prone upper back exercise lifting the arms out to the sides to strengthen the mid trapezius.",
+        "explanation": [
+            "Lie on your stomach.",
+            "Extend the arms out to the sides.",
+            "Turn the thumbs toward the ceiling.",
+            "Lift both arms off the floor.",
+            "Squeeze the shoulder blades together.",
+            "Hold briefly at the top.",
+            "Lower slowly.",
+            "Keep the forehead on the mat."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 3,
+            "events": [
+                { "rep": 1, "say": "Lift the arms." },
+                { "rep": 6, "say": "Halfway." },
+                { "rep": 11, "say": "Last repetition." },
+                { "rep": 12, "say": "Lower and rest." }
+            ]
+        }
+    },
+    "prone_y_raise": {
+        "name": "Prone Y Raise",
+        "description": "A prone upper back exercise lifting the arms in a Y shape to strengthen the lower trapezius.",
+        "explanation": [
+            "Lie on your stomach.",
+            "Extend the arms forward at an angle.",
+            "Form a Y shape with the body.",
+            "Turn the thumbs toward the ceiling.",
+            "Lift both arms off the floor.",
+            "Squeeze the shoulder blades down and back.",
+            "Hold briefly at the top.",
+            "Lower slowly."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 3,
+            "events": [
+                { "rep": 1, "say": "Lift the arms." },
+                { "rep": 6, "say": "Halfway." },
+                { "rep": 11, "say": "Last repetition." },
+                { "rep": 12, "say": "Lower and rest." }
+            ]
+        }
+    },
+    "chest_expansion": {
+        "name": "Chest Expansion",
+        "description": "A kneeling exercise pressing the arms back to open the chest and stretch the pectoral muscles.",
+        "explanation": [
+            "Kneel upright with the knees hip width apart.",
+            "Extend the arms forward.",
+            "Inhale and press both arms behind you.",
+            "Open the chest wide.",
+            "Turn the head to one side.",
+            "Turn the head to the other side.",
+            "Exhale and return the arms forward.",
+            "Keep the torso tall."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 5,
+            "events": [
+                { "rep": 1, "say": "Press the arms back." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Return and rest." }
+            ]
+        }
+    },
+    "thigh_stretch": {
+        "name": "Thigh Stretch",
+        "description": "A kneeling exercise leaning back from the knees to stretch the quadriceps and challenge core control.",
+        "explanation": [
+            "Kneel upright.",
+            "Keep the knees hip width apart.",
+            "Extend the arms forward.",
+            "Lean the body back in one straight line.",
+            "Keep the hips open and the core engaged.",
+            "Go only as far as control allows.",
+            "Return to the upright position.",
+            "Avoid sitting back onto the heels."
+        ],
+        "timing": {
+            "repetitions": 8,
+            "rep_interval_seconds": 5,
+            "events": [
+                { "rep": 1, "say": "Lean back." },
+                { "rep": 4, "say": "Halfway." },
+                { "rep": 7, "say": "One more repetition." },
+                { "rep": 8, "say": "Return upright." }
+            ]
+        }
+    },
+    "star": {
+        "name": "Star",
+        "description": "A side plank variation lifting the top arm and leg to form a star shape for full-body balance.",
+        "explanation": [
+            "Lie on your side.",
+            "Place the bottom hand on the floor.",
+            "Stack the feet.",
+            "Press up into a side plank.",
+            "Lift the top arm toward the ceiling.",
+            "Lift the top leg upward.",
+            "Hold the star shape.",
+            "Keep the body stable."
+        ],
+        "timing": {
+            "duration_seconds": 20,
+            "sides": 2,
+            "events": [
+                { "t": 0, "say": "Hold the star." },
+                { "t": 10, "say": "Ten seconds remaining." },
+                { "t": 15, "countdown": 5 },
+                { "t": 20, "say": "Lower down." }
+            ]
+        }
+    },
+    "half_roll_back": {
+        "name": "Half Roll Back",
+        "description": "A seated exercise rolling halfway back to build abdominal strength and spinal control.",
+        "explanation": [
+            "Sit upright with the knees bent.",
+            "Place the feet flat on the floor.",
+            "Extend the arms forward.",
+            "Exhale and roll the pelvis under.",
+            "Lower halfway toward the mat.",
+            "Keep the curve in the lower back.",
+            "Inhale and hold briefly.",
+            "Exhale and roll back up to seated."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 5,
+            "events": [
+                { "rep": 1, "say": "Roll back." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "One more repetition." },
+                { "rep": 10, "say": "Sit tall and rest." }
+            ]
+        }
+    },
+    "windmill": {
+        "name": "Windmill",
+        "description": "A standing lateral stretch reaching one arm overhead and sliding the other down the leg.",
+        "explanation": [
+            "Stand tall with the feet wide.",
+            "Extend both arms to the sides.",
+            "Slide one hand down the leg.",
+            "Reach the other arm overhead.",
+            "Feel the stretch along the side body.",
+            "Keep both legs straight.",
+            "Return to standing.",
+            "Switch sides."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 4,
+            "events": [
+                { "rep": 1, "say": "Reach and stretch." },
+                { "rep": 5, "say": "Halfway." },
+                { "rep": 9, "say": "Last repetition." },
+                { "rep": 10, "say": "Stand tall." }
+            ]
+        }
+    },
+    "standing_leg_circles": {
+        "name": "Standing Leg Circles",
+        "description": "A standing balance exercise drawing circles with one leg to improve hip mobility and stability.",
+        "explanation": [
+            "Stand tall on one leg.",
+            "Extend the other leg slightly forward.",
+            "Draw small circles with the foot.",
+            "Keep the standing leg stable.",
+            "Engage the core for balance.",
+            "Reverse the circles after each set.",
+            "Switch legs."
+        ],
+        "timing": {
+            "repetitions": 10,
+            "rep_interval_seconds": 2,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Begin circling." },
+                { "rep": 5, "say": "Reverse the direction." },
+                { "rep": 9, "say": "Last circle." },
+                { "rep": 10, "say": "Switch legs." }
+            ]
+        }
+    },
+    "standing_side_leg_lift": {
+        "name": "Standing Side Leg Lift",
+        "description": "A standing hip abduction exercise that builds outer hip strength and balance.",
+        "explanation": [
+            "Stand tall on one leg.",
+            "Keep the standing knee slightly soft.",
+            "Lift the other leg out to the side.",
+            "Use the outer hip muscles.",
+            "Lower the leg slowly.",
+            "Keep the torso upright.",
+            "Avoid leaning to the side."
+        ],
+        "timing": {
+            "repetitions": 15,
+            "rep_interval_seconds": 2,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Lift the leg." },
+                { "rep": 8, "say": "Halfway." },
+                { "rep": 14, "say": "Last repetition." },
+                { "rep": 15, "say": "Lower and switch." }
+            ]
+        }
+    },
+    "calf_raises": {
+        "name": "Calf Raises",
+        "description": "A standing exercise that strengthens the calves and improves ankle stability.",
+        "explanation": [
+            "Stand tall with the feet hip width apart.",
+            "Rise onto the balls of the feet.",
+            "Lift the heels as high as possible.",
+            "Hold briefly at the top.",
+            "Lower the heels slowly.",
+            "Keep the core engaged.",
+            "Keep the ankles stable."
+        ],
+        "timing": {
+            "repetitions": 15,
+            "rep_interval_seconds": 3,
+            "events": [
+                { "rep": 1, "say": "Rise up." },
+                { "rep": 8, "say": "Halfway." },
+                { "rep": 14, "say": "Last repetition." },
+                { "rep": 15, "say": "Lower and rest." }
+            ]
+        }
+    },
+    "quadruped_leg_extension": {
+        "name": "Quadruped Leg Extension",
+        "description": "A hands-and-knees exercise extending one leg back to strengthen the glutes and hamstrings.",
+        "explanation": [
+            "Move onto hands and knees.",
+            "Place the hands under the shoulders.",
+            "Place the knees under the hips.",
+            "Extend one leg straight back.",
+            "Lift the leg to hip height.",
+            "Hold briefly.",
+            "Lower the knee slowly.",
+            "Keep the pelvis level."
+        ],
+        "timing": {
+            "repetitions": 12,
+            "rep_interval_seconds": 3,
+            "sides": 2,
+            "events": [
+                { "rep": 1, "say": "Extend the leg." },
+                { "rep": 6, "say": "Halfway." },
+                { "rep": 11, "say": "Last repetition." },
+                { "rep": 12, "say": "Lower and switch." }
+            ]
+        }
+    },
+    "glute_bridge_hold": {
+        "name": "Glute Bridge Hold",
+        "description": "An isometric bridge hold that builds sustained glute and hamstring endurance.",
+        "explanation": [
+            "Lie on your back.",
+            "Bend the knees.",
+            "Place the feet flat on the floor.",
+            "Lift the hips into a bridge.",
+            "Squeeze the glutes at the top.",
+            "Hold the position.",
+            "Breathe steadily.",
+            "Keep the ribs down."
+        ],
+        "timing": {
+            "duration_seconds": 45,
+            "events": [
+                { "t": 0, "say": "Hold the bridge." },
+                { "t": 20, "say": "Keep squeezing." },
+                { "t": 35, "say": "Ten seconds remaining." },
+                { "t": 40, "countdown": 5 },
+                { "t": 45, "say": "Lower the hips." }
+            ]
+        }
+    },
+    "chest_opener_stretch": {
+        "name": "Chest Opener Stretch",
+        "description": "A gentle stretch that opens the chest and front of the shoulders.",
+        "explanation": [
+            "Stand or kneel upright.",
+            "Clasp the hands behind the back.",
+            "Straighten the arms.",
+            "Lift the hands away from the body.",
+            "Open the chest wide.",
+            "Lift the gaze slightly.",
+            "Breathe deeply.",
+            "Hold the stretch."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "events": [
+                { "t": 0, "say": "Hold the stretch." },
+                { "t": 20, "say": "Ten seconds remaining." },
+                { "t": 25, "countdown": 5 },
+                { "t": 30, "say": "Release the hands." }
+            ]
+        }
+    },
+    "standing_quad_stretch": {
+        "name": "Standing Quad Stretch",
+        "description": "A standing stretch targeting the quadriceps and hip flexors.",
+        "explanation": [
+            "Stand tall on one leg.",
+            "Bend the other knee behind you.",
+            "Hold the foot with one hand.",
+            "Pull the heel toward the glutes.",
+            "Keep the knees close together.",
+            "Stand tall through the spine.",
+            "Hold the stretch."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "sides": 2,
+            "events": [
+                { "t": 0, "say": "Hold the stretch." },
+                { "t": 20, "say": "Ten seconds remaining." },
+                { "t": 25, "countdown": 5 },
+                { "t": 30, "say": "Release and switch." }
+            ]
+        }
+    },
+    "neck_stretch": {
+        "name": "Neck Stretch",
+        "description": "A gentle lateral neck stretch to release tension in the upper trapezius.",
+        "explanation": [
+            "Sit or stand tall.",
+            "Drop one ear toward the shoulder.",
+            "Keep the opposite shoulder down.",
+            "Place one hand gently on the head.",
+            "Do not pull, just rest the hand.",
+            "Breathe into the stretch.",
+            "Hold and relax."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "sides": 2,
+            "events": [
+                { "t": 0, "say": "Hold the stretch." },
+                { "t": 20, "say": "Ten seconds remaining." },
+                { "t": 25, "countdown": 5 },
+                { "t": 30, "say": "Release and switch." }
+            ]
+        }
+    },
+    "seated_forward_fold": {
+        "name": "Seated Forward Fold",
+        "description": "A seated stretch folding forward over both legs to lengthen the hamstrings and lower back.",
+        "explanation": [
+            "Sit upright with the legs extended.",
+            "Keep the legs together.",
+            "Flex the feet.",
+            "Inhale and reach the arms overhead.",
+            "Exhale and fold forward from the hips.",
+            "Reach toward the feet.",
+            "Keep the spine as long as possible.",
+            "Relax into the stretch."
+        ],
+        "timing": {
+            "duration_seconds": 60,
+            "events": [
+                { "t": 0, "say": "Fold forward and hold." },
+                { "t": 30, "say": "Halfway." },
+                { "t": 50, "say": "Ten seconds remaining." },
+                { "t": 55, "countdown": 5 },
+                { "t": 60, "say": "Slowly sit up." }
+            ]
+        }
+    },
+    "spinal_balance": {
+        "name": "Spinal Balance",
+        "description": "A quadruped balance hold extending the opposite arm and leg to build stability and coordination.",
+        "explanation": [
+            "Move onto hands and knees.",
+            "Extend one arm forward.",
+            "Extend the opposite leg back.",
+            "Hold the position.",
+            "Keep the hips level.",
+            "Engage the core.",
+            "Breathe steadily."
+        ],
+        "timing": {
+            "duration_seconds": 30,
+            "sides": 2,
+            "events": [
+                { "t": 0, "say": "Extend and hold." },
+                { "t": 20, "say": "Ten seconds remaining." },
+                { "t": 25, "countdown": 5 },
+                { "t": 30, "say": "Lower and switch." }
+            ]
+        }
+    }
+}
