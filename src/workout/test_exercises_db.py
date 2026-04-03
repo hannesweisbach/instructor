@@ -117,3 +117,81 @@ class TestNoDuplicates:
         for a, b in KNOWN_SIMILAR_PAIRS:
             assert a in data, f"KNOWN_SIMILAR_PAIRS references missing key {a!r}"
             assert b in data, f"KNOWN_SIMILAR_PAIRS references missing key {b!r}"
+
+
+class TestRepAddressing:
+    def test_rep_values_are_valid_type(self):
+        data = _load_raw()
+        for key, ex in data.items():
+            for ev in ex["timing"]["events"]:
+                if "rep" not in ev:
+                    continue
+                r = ev["rep"]
+                assert isinstance(r, (int, float)), (
+                    f"{key!r}: rep={r!r} is not int or float"
+                )
+
+    def test_float_reps_in_unit_range(self):
+        data = _load_raw()
+        for key, ex in data.items():
+            for ev in ex["timing"]["events"]:
+                if "rep" not in ev:
+                    continue
+                r = ev["rep"]
+                if isinstance(r, float):
+                    assert 0.0 <= r <= 1.0, (
+                        f"{key!r}: float rep={r} outside [0.0, 1.0]"
+                    )
+
+    def test_negative_int_reps_are_valid(self):
+        data = _load_raw()
+        for key, ex in data.items():
+            for ev in ex["timing"]["events"]:
+                if "rep" not in ev:
+                    continue
+                r = ev["rep"]
+                if isinstance(r, int) and r < 0:
+                    total = ex["timing"].get("repetitions")
+                    if total is not None:
+                        assert abs(r) <= total, (
+                            f"{key!r}: rep={r} exceeds total={total}"
+                        )
+
+
+class TestTimeAddressing:
+    def test_t_values_are_valid_type(self):
+        data = _load_raw()
+        for key, ex in data.items():
+            for ev in ex["timing"]["events"]:
+                if "t" not in ev:
+                    continue
+                t = ev["t"]
+                assert isinstance(t, (int, float)), (
+                    f"{key!r}: t={t!r} is not int or float"
+                )
+
+    def test_float_t_in_unit_range(self):
+        data = _load_raw()
+        for key, ex in data.items():
+            for ev in ex["timing"]["events"]:
+                if "t" not in ev:
+                    continue
+                t = ev["t"]
+                if isinstance(t, float):
+                    assert 0.0 <= t <= 1.0, (
+                        f"{key!r}: float t={t} outside [0.0, 1.0]"
+                    )
+
+    def test_negative_int_t_within_duration(self):
+        data = _load_raw()
+        for key, ex in data.items():
+            for ev in ex["timing"]["events"]:
+                if "t" not in ev:
+                    continue
+                t = ev["t"]
+                if isinstance(t, int) and t < 0:
+                    dur = ex["timing"].get("duration_seconds")
+                    if dur is not None:
+                        assert abs(t) <= dur, (
+                            f"{key!r}: t={t} exceeds duration={dur}"
+                        )

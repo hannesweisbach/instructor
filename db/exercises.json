@@ -17,11 +17,26 @@
         "timing": {
             "duration_seconds": 120,
             "events": [
-                { "t": 0, "say": "Begin breathing." },
-                { "t": 30, "say": "Keep breathing slowly." },
-                { "t": 60, "say": "Halfway there." },
-                { "t": 110, "say": "Ten seconds remaining." },
-                { "t": 5, "countdown": 5 }
+                {
+                    "t": 0,
+                    "say": "Begin breathing."
+                },
+                {
+                    "t": 30,
+                    "say": "Keep breathing slowly."
+                },
+                {
+                    "t": 60,
+                    "say": "Halfway there."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": 5,
+                    "countdown": 5
+                }
             ]
         }
     },
@@ -38,13 +53,29 @@
             "Move slowly and with control."
         ],
         "timing": {
+            "repetitions": 15,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Start." },
-                { "rep": 5, "say": "Keep moving slowly." },
-                { "rep": 10, "say": "Five repetitions remaining." },
-                { "rep": 14, "say": "Last repetition." },
-                { "rep": 15, "say": "And relax." }
+                {
+                    "rep": 0,
+                    "say": "Start."
+                },
+                {
+                    "rep": 5,
+                    "say": "Keep moving slowly."
+                },
+                {
+                    "rep": -5,
+                    "say": "Five repetitions remaining."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "And relax."
+                }
             ]
         }
     },
@@ -65,10 +96,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 6,
             "events": [
-                { "rep": 1, "say": "Lift the hips." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Lower down and relax." }
+                {
+                    "rep": 0,
+                    "say": "Lift the hips."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down and relax."
+                }
             ]
         }
     },
@@ -88,10 +131,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 2.8,
             "events": [
-                { "rep": 1, "say": "Begin pumping." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "Last breathing cycle." },
-                { "rep": 10, "say": "Stop pumping and rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin pumping."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last breathing cycle."
+                },
+                {
+                    "rep": -1,
+                    "say": "Stop pumping and rest."
+                }
             ]
         }
     },
@@ -111,10 +166,22 @@
             "repetitions": 20,
             "rep_interval_seconds": 3,
             "events": [
-                { "rep": 1, "say": "Begin marching." },
-                { "rep": 10, "say": "Halfway." },
-                { "rep": 18, "say": "Two repetitions remaining." },
-                { "rep": 20, "say": "Lower the hips." }
+                {
+                    "rep": 0,
+                    "say": "Begin marching."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -3,
+                    "say": "Two repetitions remaining."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the hips."
+                }
             ]
         }
     },
@@ -133,11 +200,26 @@
         "timing": {
             "duration_seconds": 45,
             "events": [
-                { "t": 0, "say": "Begin swimming." },
-                { "t": 20, "say": "Keep alternating." },
-                { "t": 35, "say": "Ten seconds remaining." },
-                { "t": 40, "countdown": 5 },
-                { "t": 45, "say": "Rest." }
+                {
+                    "t": 0,
+                    "say": "Begin swimming."
+                },
+                {
+                    "t": 20,
+                    "say": "Keep alternating."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Rest."
+                }
             ]
         }
     },
@@ -159,10 +241,22 @@
             "repetitions": 20,
             "rep_interval_seconds": 3,
             "events": [
-                { "rep": 1, "say": "Begin alternating sides." },
-                { "rep": 10, "say": "Halfway." },
-                { "rep": 18, "say": "Two repetitions remaining." },
-                { "rep": 20, "say": "Relax." }
+                {
+                    "rep": 0,
+                    "say": "Begin alternating sides."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -3,
+                    "say": "Two repetitions remaining."
+                },
+                {
+                    "rep": -1,
+                    "say": "Relax."
+                }
             ]
         }
     },
@@ -183,10 +277,22 @@
             "repetitions": 24,
             "rep_interval_seconds": 2,
             "events": [
-                { "rep": 1, "say": "Begin switching legs." },
-                { "rep": 12, "say": "Halfway." },
-                { "rep": 22, "say": "Two more repetitions." },
-                { "rep": 24, "say": "Rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin switching legs."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -3,
+                    "say": "Two more repetitions."
+                },
+                {
+                    "rep": -1,
+                    "say": "Rest."
+                }
             ]
         }
     },
@@ -207,10 +313,22 @@
             "repetitions": 15,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Start extending." },
-                { "rep": 8, "say": "Halfway." },
-                { "rep": 14, "say": "Last repetition." },
-                { "rep": 15, "say": "Relax." }
+                {
+                    "rep": 0,
+                    "say": "Start extending."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Relax."
+                }
             ]
         }
     },
@@ -229,10 +347,22 @@
         "timing": {
             "duration_seconds": 30,
             "events": [
-                { "t": 0, "say": "Hold the position." },
-                { "t": 20, "say": "Ten seconds remaining." },
-                { "t": 25, "countdown": 5 },
-                { "t": 30, "say": "Relax." }
+                {
+                    "t": 0,
+                    "say": "Hold the position."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Relax."
+                }
             ]
         }
     },
@@ -253,10 +383,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 5,
             "events": [
-                { "rep": 1, "say": "Lift the hips." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Lower down." }
+                {
+                    "rep": 0,
+                    "say": "Lift the hips."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down."
+                }
             ]
         }
     },
@@ -277,9 +419,18 @@
             "rep_interval_seconds": 2,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Lift the leg." },
-                { "rep": 10, "say": "Halfway." },
-                { "rep": 18, "say": "Two more repetitions." }
+                {
+                    "rep": 0,
+                    "say": "Lift the leg."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -3,
+                    "say": "Two more repetitions."
+                }
             ]
         }
     },
@@ -300,9 +451,18 @@
             "rep_interval_seconds": 2,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Lift the knee." },
-                { "rep": 10, "say": "Halfway." },
-                { "rep": 18, "say": "Two more repetitions." }
+                {
+                    "rep": 0,
+                    "say": "Lift the knee."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -3,
+                    "say": "Two more repetitions."
+                }
             ]
         }
     },
@@ -322,10 +482,22 @@
             "repetitions": 12,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Lift the chest." },
-                { "rep": 6, "say": "Halfway." },
-                { "rep": 11, "say": "One more repetition." },
-                { "rep": 12, "say": "Relax." }
+                {
+                    "rep": 0,
+                    "say": "Lift the chest."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Relax."
+                }
             ]
         }
     },
@@ -344,10 +516,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 6,
             "events": [
-                { "rep": 1, "say": "Walk the heels forward." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Lower the hips." }
+                {
+                    "rep": 0,
+                    "say": "Walk the heels forward."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the hips."
+                }
             ]
         }
     },
@@ -366,10 +550,22 @@
         "timing": {
             "duration_seconds": 30,
             "events": [
-                { "t": 0, "say": "Hold the position." },
-                { "t": 20, "say": "Ten seconds remaining." },
-                { "t": 25, "countdown": 5 },
-                { "t": 30, "say": "Lower down." }
+                {
+                    "t": 0,
+                    "say": "Hold the position."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Lower down."
+                }
             ]
         }
     },
@@ -388,10 +584,22 @@
             "duration_seconds": 30,
             "sides": 2,
             "events": [
-                { "t": 0, "say": "Hold the plank." },
-                { "t": 20, "say": "Ten seconds remaining." },
-                { "t": 25, "countdown": 5 },
-                { "t": 30, "say": "Lower down." }
+                {
+                    "t": 0,
+                    "say": "Hold the plank."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Lower down."
+                }
             ]
         }
     },
@@ -411,10 +619,22 @@
             "repetitions": 12,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Rotate and reach." },
-                { "rep": 6, "say": "Halfway." },
-                { "rep": 11, "say": "Last repetition." },
-                { "rep": 12, "say": "Relax." }
+                {
+                    "rep": 0,
+                    "say": "Rotate and reach."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Relax."
+                }
             ]
         }
     },
@@ -434,10 +654,22 @@
             "repetitions": 16,
             "rep_interval_seconds": 3,
             "events": [
-                { "rep": 1, "say": "Extend and hold." },
-                { "rep": 8, "say": "Halfway." },
-                { "rep": 15, "say": "Last repetition." },
-                { "rep": 16, "say": "Relax." }
+                {
+                    "rep": 0,
+                    "say": "Extend and hold."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Relax."
+                }
             ]
         }
     },
@@ -456,9 +688,18 @@
             "duration_seconds": 45,
             "sides": 2,
             "events": [
-                { "t": 0, "say": "Hold the stretch." },
-                { "t": 35, "say": "Ten seconds remaining." },
-                { "t": 40, "countdown": 5 }
+                {
+                    "t": 0,
+                    "say": "Hold the stretch."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                }
             ]
         }
     },
@@ -477,9 +718,18 @@
             "duration_seconds": 60,
             "sides": 2,
             "events": [
-                { "t": 0, "say": "Hold the stretch." },
-                { "t": 50, "say": "Ten seconds remaining." },
-                { "t": 55, "countdown": 5 }
+                {
+                    "t": 0,
+                    "say": "Hold the stretch."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                }
             ]
         }
     },
@@ -497,9 +747,18 @@
             "duration_seconds": 40,
             "sides": 2,
             "events": [
-                { "t": 0, "say": "Hold the stretch." },
-                { "t": 30, "say": "Ten seconds remaining." },
-                { "t": 35, "countdown": 5 }
+                {
+                    "t": 0,
+                    "say": "Hold the stretch."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                }
             ]
         }
     },
@@ -519,10 +778,22 @@
             "rep_interval_seconds": 3,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Rotate slowly." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "Last repetition." },
-                { "rep": 10, "say": "Relax." }
+                {
+                    "rep": 0,
+                    "say": "Rotate slowly."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Relax."
+                }
             ]
         }
     },
@@ -540,10 +811,22 @@
         "timing": {
             "duration_seconds": 120,
             "events": [
-                { "t": 0, "say": "Relax and breathe." },
-                { "t": 110, "say": "Ten seconds remaining." },
-                { "t": 115, "countdown": 5 },
-                { "t": 120, "say": "Slowly sit up." }
+                {
+                    "t": 0,
+                    "say": "Relax and breathe."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Slowly sit up."
+                }
             ]
         }
     },
@@ -565,10 +848,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 6,
             "events": [
-                { "rep": 1, "say": "Begin rolling up." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Roll down and relax." }
+                {
+                    "rep": 0,
+                    "say": "Begin rolling up."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Roll down and relax."
+                }
             ]
         }
     },
@@ -590,10 +885,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Begin rolling." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Balance and rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin rolling."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Balance and rest."
+                }
             ]
         }
     },
@@ -615,10 +922,22 @@
             "repetitions": 20,
             "rep_interval_seconds": 2,
             "events": [
-                { "rep": 1, "say": "Begin rotating." },
-                { "rep": 10, "say": "Halfway." },
-                { "rep": 18, "say": "Two more repetitions." },
-                { "rep": 20, "say": "Rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin rotating."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -3,
+                    "say": "Two more repetitions."
+                },
+                {
+                    "rep": -1,
+                    "say": "Rest."
+                }
             ]
         }
     },
@@ -640,10 +959,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 5,
             "events": [
-                { "rep": 1, "say": "Reach forward." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Sit tall and relax." }
+                {
+                    "rep": 0,
+                    "say": "Reach forward."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Sit tall and relax."
+                }
             ]
         }
     },
@@ -666,10 +997,22 @@
             "rep_interval_seconds": 3,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Begin circling." },
-                { "rep": 5, "say": "Reverse the direction." },
-                { "rep": 9, "say": "Last circle." },
-                { "rep": 10, "say": "Lower the leg." }
+                {
+                    "rep": 0,
+                    "say": "Begin circling."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Reverse the direction."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last circle."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the leg."
+                }
             ]
         }
     },
@@ -691,10 +1034,22 @@
             "repetitions": 15,
             "rep_interval_seconds": 3,
             "events": [
-                { "rep": 1, "say": "Lift and hold." },
-                { "rep": 8, "say": "Halfway." },
-                { "rep": 14, "say": "Last repetition." },
-                { "rep": 15, "say": "Lower down and relax." }
+                {
+                    "rep": 0,
+                    "say": "Lift and hold."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down and relax."
+                }
             ]
         }
     },
@@ -713,11 +1068,26 @@
         "timing": {
             "duration_seconds": 45,
             "events": [
-                { "t": 0, "say": "Hold the plank." },
-                { "t": 20, "say": "Keep breathing." },
-                { "t": 35, "say": "Ten seconds remaining." },
-                { "t": 40, "countdown": 5 },
-                { "t": 45, "say": "Lower down." }
+                {
+                    "t": 0,
+                    "say": "Hold the plank."
+                },
+                {
+                    "t": 20,
+                    "say": "Keep breathing."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Lower down."
+                }
             ]
         }
     },
@@ -740,10 +1110,22 @@
             "rep_interval_seconds": 3,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Begin kicking." },
-                { "rep": 8, "say": "Halfway." },
-                { "rep": 15, "say": "Last repetition." },
-                { "rep": 16, "say": "Lower the leg." }
+                {
+                    "rep": 0,
+                    "say": "Begin kicking."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the leg."
+                }
             ]
         }
     },
@@ -765,10 +1147,22 @@
             "repetitions": 12,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Begin moving." },
-                { "rep": 6, "say": "Halfway." },
-                { "rep": 11, "say": "Last repetition." },
-                { "rep": 12, "say": "Return to neutral." }
+                {
+                    "rep": 0,
+                    "say": "Begin moving."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Return to neutral."
+                }
             ]
         }
     },
@@ -790,10 +1184,22 @@
             "repetitions": 8,
             "rep_interval_seconds": 6,
             "events": [
-                { "rep": 1, "say": "Roll up." },
-                { "rep": 4, "say": "Halfway." },
-                { "rep": 7, "say": "One more repetition." },
-                { "rep": 8, "say": "Roll down and rest." }
+                {
+                    "rep": 0,
+                    "say": "Roll up."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Roll down and rest."
+                }
             ]
         }
     },
@@ -814,10 +1220,22 @@
             "repetitions": 20,
             "rep_interval_seconds": 2,
             "events": [
-                { "rep": 1, "say": "Begin switching." },
-                { "rep": 10, "say": "Halfway." },
-                { "rep": 18, "say": "Two more repetitions." },
-                { "rep": 20, "say": "Rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin switching."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -3,
+                    "say": "Two more repetitions."
+                },
+                {
+                    "rep": -1,
+                    "say": "Rest."
+                }
             ]
         }
     },
@@ -839,10 +1257,22 @@
             "rep_interval_seconds": 4,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Extend the leg." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "Last repetition." },
-                { "rep": 10, "say": "Lower the hips." }
+                {
+                    "rep": 0,
+                    "say": "Extend the leg."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the hips."
+                }
             ]
         }
     },
@@ -864,10 +1294,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 5,
             "events": [
-                { "rep": 1, "say": "Begin rolling." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "Last repetition." },
-                { "rep": 10, "say": "Balance and rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin rolling."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Balance and rest."
+                }
             ]
         }
     },
@@ -888,10 +1330,22 @@
             "repetitions": 8,
             "rep_interval_seconds": 5,
             "events": [
-                { "rep": 1, "say": "Roll back." },
-                { "rep": 4, "say": "Halfway." },
-                { "rep": 7, "say": "One more repetition." },
-                { "rep": 8, "say": "Balance and rest." }
+                {
+                    "rep": 0,
+                    "say": "Roll back."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Balance and rest."
+                }
             ]
         }
     },
@@ -912,10 +1366,22 @@
             "rep_interval_seconds": 5,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Reach and stretch." },
-                { "rep": 4, "say": "Halfway." },
-                { "rep": 7, "say": "Last repetition." },
-                { "rep": 8, "say": "Relax." }
+                {
+                    "rep": 0,
+                    "say": "Reach and stretch."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Relax."
+                }
             ]
         }
     },
@@ -936,10 +1402,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 5,
             "events": [
-                { "rep": 1, "say": "Lift the chest." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Lower down and relax." }
+                {
+                    "rep": 0,
+                    "say": "Lift the chest."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down and relax."
+                }
             ]
         }
     },
@@ -959,11 +1437,26 @@
         "timing": {
             "duration_seconds": 30,
             "events": [
-                { "t": 0, "say": "Begin beating." },
-                { "t": 15, "say": "Halfway." },
-                { "t": 20, "say": "Ten seconds remaining." },
-                { "t": 25, "countdown": 5 },
-                { "t": 30, "say": "Lower the legs." }
+                {
+                    "t": 0,
+                    "say": "Begin beating."
+                },
+                {
+                    "t": 15,
+                    "say": "Halfway."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Lower the legs."
+                }
             ]
         }
     },
@@ -985,10 +1478,22 @@
             "rep_interval_seconds": 3,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Begin kicking." },
-                { "rep": 6, "say": "Halfway." },
-                { "rep": 11, "say": "Last repetition." },
-                { "rep": 12, "say": "Return to kneeling." }
+                {
+                    "rep": 0,
+                    "say": "Begin kicking."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Return to kneeling."
+                }
             ]
         }
     },
@@ -1009,10 +1514,22 @@
             "repetitions": 20,
             "rep_interval_seconds": 2,
             "events": [
-                { "rep": 1, "say": "Begin tapping." },
-                { "rep": 10, "say": "Halfway." },
-                { "rep": 18, "say": "Two more repetitions." },
-                { "rep": 20, "say": "Rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin tapping."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -3,
+                    "say": "Two more repetitions."
+                },
+                {
+                    "rep": -1,
+                    "say": "Rest."
+                }
             ]
         }
     },
@@ -1033,10 +1550,22 @@
             "rep_interval_seconds": 2,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Lift the leg." },
-                { "rep": 10, "say": "Halfway." },
-                { "rep": 18, "say": "Two more repetitions." },
-                { "rep": 20, "say": "Lower and switch." }
+                {
+                    "rep": 0,
+                    "say": "Lift the leg."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -3,
+                    "say": "Two more repetitions."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower and switch."
+                }
             ]
         }
     },
@@ -1057,10 +1586,22 @@
             "rep_interval_seconds": 3,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Begin circling." },
-                { "rep": 5, "say": "Reverse the direction." },
-                { "rep": 9, "say": "Last circle." },
-                { "rep": 10, "say": "Lower the knee." }
+                {
+                    "rep": 0,
+                    "say": "Begin circling."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Reverse the direction."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last circle."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the knee."
+                }
             ]
         }
     },
@@ -1082,10 +1623,22 @@
             "repetitions": 6,
             "rep_interval_seconds": 8,
             "events": [
-                { "rep": 1, "say": "Roll down slowly." },
-                { "rep": 3, "say": "Halfway." },
-                { "rep": 5, "say": "Last repetition." },
-                { "rep": 6, "say": "Stand tall and relax." }
+                {
+                    "rep": 0,
+                    "say": "Roll down slowly."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Stand tall and relax."
+                }
             ]
         }
     },
@@ -1107,10 +1660,22 @@
             "repetitions": 6,
             "rep_interval_seconds": 8,
             "events": [
-                { "rep": 1, "say": "Roll up into the V." },
-                { "rep": 3, "say": "Halfway." },
-                { "rep": 5, "say": "One more repetition." },
-                { "rep": 6, "say": "Roll down and rest." }
+                {
+                    "rep": 0,
+                    "say": "Roll up into the V."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Roll down and rest."
+                }
             ]
         }
     },
@@ -1133,10 +1698,22 @@
             "repetitions": 6,
             "rep_interval_seconds": 8,
             "events": [
-                { "rep": 1, "say": "Roll the legs over." },
-                { "rep": 3, "say": "Halfway." },
-                { "rep": 5, "say": "One more repetition." },
-                { "rep": 6, "say": "Lower down and rest." }
+                {
+                    "rep": 0,
+                    "say": "Roll the legs over."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down and rest."
+                }
             ]
         }
     },
@@ -1158,10 +1735,22 @@
             "repetitions": 8,
             "rep_interval_seconds": 5,
             "events": [
-                { "rep": 1, "say": "Begin circling." },
-                { "rep": 4, "say": "Reverse the direction." },
-                { "rep": 7, "say": "One more repetition." },
-                { "rep": 8, "say": "Lower the legs and rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin circling."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Reverse the direction."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the legs and rest."
+                }
             ]
         }
     },
@@ -1183,10 +1772,22 @@
             "repetitions": 12,
             "rep_interval_seconds": 3,
             "events": [
-                { "rep": 1, "say": "Rotate and pulse." },
-                { "rep": 6, "say": "Halfway." },
-                { "rep": 11, "say": "Last repetition." },
-                { "rep": 12, "say": "Return to centre." }
+                {
+                    "rep": 0,
+                    "say": "Rotate and pulse."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Return to centre."
+                }
             ]
         }
     },
@@ -1208,10 +1809,22 @@
             "repetitions": 8,
             "rep_interval_seconds": 7,
             "events": [
-                { "rep": 1, "say": "Roll up." },
-                { "rep": 4, "say": "Halfway." },
-                { "rep": 7, "say": "One more repetition." },
-                { "rep": 8, "say": "Roll down and rest." }
+                {
+                    "rep": 0,
+                    "say": "Roll up."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Roll down and rest."
+                }
             ]
         }
     },
@@ -1232,10 +1845,22 @@
             "repetitions": 12,
             "rep_interval_seconds": 3,
             "events": [
-                { "rep": 1, "say": "Begin pedalling." },
-                { "rep": 6, "say": "Halfway." },
-                { "rep": 11, "say": "Last repetition." },
-                { "rep": 12, "say": "Lower the hips down." }
+                {
+                    "rep": 0,
+                    "say": "Begin pedalling."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the hips down."
+                }
             ]
         }
     },
@@ -1257,10 +1882,22 @@
             "repetitions": 8,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Begin circling." },
-                { "rep": 4, "say": "Reverse the direction." },
-                { "rep": 7, "say": "One more circle." },
-                { "rep": 8, "say": "Lower the legs." }
+                {
+                    "rep": 0,
+                    "say": "Begin circling."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Reverse the direction."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more circle."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the legs."
+                }
             ]
         }
     },
@@ -1281,10 +1918,22 @@
             "repetitions": 8,
             "rep_interval_seconds": 3,
             "events": [
-                { "rep": 1, "say": "Begin rocking." },
-                { "rep": 4, "say": "Halfway." },
-                { "rep": 7, "say": "One more repetition." },
-                { "rep": 8, "say": "Lower down and rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin rocking."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down and rest."
+                }
             ]
         }
     },
@@ -1305,10 +1954,22 @@
             "repetitions": 20,
             "rep_interval_seconds": 2,
             "events": [
-                { "rep": 1, "say": "Begin kicking." },
-                { "rep": 10, "say": "Halfway." },
-                { "rep": 18, "say": "Two more repetitions." },
-                { "rep": 20, "say": "Rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin kicking."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -3,
+                    "say": "Two more repetitions."
+                },
+                {
+                    "rep": -1,
+                    "say": "Rest."
+                }
             ]
         }
     },
@@ -1329,10 +1990,22 @@
             "repetitions": 8,
             "rep_interval_seconds": 6,
             "events": [
-                { "rep": 1, "say": "Kick and extend." },
-                { "rep": 4, "say": "Halfway." },
-                { "rep": 7, "say": "One more repetition." },
-                { "rep": 8, "say": "Lower down and rest." }
+                {
+                    "rep": 0,
+                    "say": "Kick and extend."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down and rest."
+                }
             ]
         }
     },
@@ -1353,9 +2026,18 @@
             "repetitions": 5,
             "rep_interval_seconds": 8,
             "events": [
-                { "rep": 1, "say": "Roll over and lift." },
-                { "rep": 3, "say": "Halfway." },
-                { "rep": 5, "say": "Roll down and rest." }
+                {
+                    "rep": 0,
+                    "say": "Roll over and lift."
+                },
+                {
+                    "rep": -3,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -1,
+                    "say": "Roll down and rest."
+                }
             ]
         }
     },
@@ -1376,10 +2058,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Lift the leg." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Lower down." }
+                {
+                    "rep": 0,
+                    "say": "Lift the leg."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down."
+                }
             ]
         }
     },
@@ -1400,10 +2094,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Lift the leg." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Lower the hips." }
+                {
+                    "rep": 0,
+                    "say": "Lift the leg."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the hips."
+                }
             ]
         }
     },
@@ -1424,10 +2130,22 @@
             "rep_interval_seconds": 5,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Press up and arc." },
-                { "rep": 3, "say": "Halfway." },
-                { "rep": 5, "say": "One more repetition." },
-                { "rep": 6, "say": "Lower down." }
+                {
+                    "rep": 0,
+                    "say": "Press up and arc."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down."
+                }
             ]
         }
     },
@@ -1449,10 +2167,22 @@
             "repetitions": 6,
             "rep_interval_seconds": 10,
             "events": [
-                { "rep": 1, "say": "Roll back and switch." },
-                { "rep": 3, "say": "Halfway." },
-                { "rep": 5, "say": "One more repetition." },
-                { "rep": 6, "say": "Sit tall and rest." }
+                {
+                    "rep": 0,
+                    "say": "Roll back and switch."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Sit tall and rest."
+                }
             ]
         }
     },
@@ -1473,10 +2203,22 @@
             "repetitions": 8,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Extend and hold." },
-                { "rep": 4, "say": "Halfway." },
-                { "rep": 7, "say": "One more repetition." },
-                { "rep": 8, "say": "Roll down slowly." }
+                {
+                    "rep": 0,
+                    "say": "Extend and hold."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Roll down slowly."
+                }
             ]
         }
     },
@@ -1497,10 +2239,22 @@
             "repetitions": 8,
             "rep_interval_seconds": 3,
             "events": [
-                { "rep": 1, "say": "Begin rocking." },
-                { "rep": 4, "say": "Halfway." },
-                { "rep": 7, "say": "One more repetition." },
-                { "rep": 8, "say": "Release and rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin rocking."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Release and rest."
+                }
             ]
         }
     },
@@ -1520,9 +2274,18 @@
             "repetitions": 5,
             "rep_interval_seconds": 12,
             "events": [
-                { "rep": 1, "say": "Roll down and walk out." },
-                { "rep": 3, "say": "Halfway." },
-                { "rep": 5, "say": "Walk back and roll up." }
+                {
+                    "rep": 0,
+                    "say": "Roll down and walk out."
+                },
+                {
+                    "rep": -3,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -1,
+                    "say": "Walk back and roll up."
+                }
             ]
         }
     },
@@ -1543,10 +2306,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 5,
             "events": [
-                { "rep": 1, "say": "Swing and kick." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Rest." }
+                {
+                    "rep": 0,
+                    "say": "Swing and kick."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Rest."
+                }
             ]
         }
     },
@@ -1567,10 +2342,22 @@
             "repetitions": 12,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Begin lowering." },
-                { "rep": 6, "say": "Halfway." },
-                { "rep": 11, "say": "Last repetition." },
-                { "rep": 12, "say": "Rest." }
+                {
+                    "rep": 0,
+                    "say": "Begin lowering."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Rest."
+                }
             ]
         }
     },
@@ -1590,10 +2377,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Rotate and lean." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "Last repetition." },
-                { "rep": 10, "say": "Return upright." }
+                {
+                    "rep": 0,
+                    "say": "Rotate and lean."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Return upright."
+                }
             ]
         }
     },
@@ -1614,10 +2413,22 @@
             "rep_interval_seconds": 2,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Begin circling." },
-                { "rep": 5, "say": "Reverse the direction." },
-                { "rep": 9, "say": "Last circle." },
-                { "rep": 10, "say": "Lower the leg." }
+                {
+                    "rep": 0,
+                    "say": "Begin circling."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Reverse the direction."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last circle."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the leg."
+                }
             ]
         }
     },
@@ -1640,10 +2451,22 @@
             "rep_interval_seconds": 4,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Begin pedalling." },
-                { "rep": 5, "say": "Reverse the direction." },
-                { "rep": 9, "say": "Last repetition." },
-                { "rep": 10, "say": "Lower the leg." }
+                {
+                    "rep": 0,
+                    "say": "Begin pedalling."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Reverse the direction."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower the leg."
+                }
             ]
         }
     },
@@ -1664,10 +2487,22 @@
             "rep_interval_seconds": 5,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Reach under and stretch." },
-                { "rep": 4, "say": "Halfway." },
-                { "rep": 7, "say": "One more repetition." },
-                { "rep": 8, "say": "Return to neutral." }
+                {
+                    "rep": 0,
+                    "say": "Reach under and stretch."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Return to neutral."
+                }
             ]
         }
     },
@@ -1689,10 +2524,22 @@
             "rep_interval_seconds": 5,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Open the arm." },
-                { "rep": 4, "say": "Halfway." },
-                { "rep": 7, "say": "One more repetition." },
-                { "rep": 8, "say": "Return and switch." }
+                {
+                    "rep": 0,
+                    "say": "Open the arm."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Return and switch."
+                }
             ]
         }
     },
@@ -1713,9 +2560,18 @@
             "duration_seconds": 45,
             "sides": 2,
             "events": [
-                { "t": 0, "say": "Lower the knees and hold." },
-                { "t": 35, "say": "Ten seconds remaining." },
-                { "t": 40, "countdown": 5 }
+                {
+                    "t": 0,
+                    "say": "Lower the knees and hold."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                }
             ]
         }
     },
@@ -1736,9 +2592,18 @@
             "duration_seconds": 45,
             "sides": 2,
             "events": [
-                { "t": 0, "say": "Hold the stretch." },
-                { "t": 35, "say": "Ten seconds remaining." },
-                { "t": 40, "countdown": 5 }
+                {
+                    "t": 0,
+                    "say": "Hold the stretch."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                }
             ]
         }
     },
@@ -1757,11 +2622,26 @@
         "timing": {
             "duration_seconds": 45,
             "events": [
-                { "t": 0, "say": "Hold the plank." },
-                { "t": 20, "say": "Keep breathing." },
-                { "t": 35, "say": "Ten seconds remaining." },
-                { "t": 40, "countdown": 5 },
-                { "t": 45, "say": "Lower down." }
+                {
+                    "t": 0,
+                    "say": "Hold the plank."
+                },
+                {
+                    "t": 20,
+                    "say": "Keep breathing."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Lower down."
+                }
             ]
         }
     },
@@ -1781,10 +2661,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Lift the hips." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Lower down." }
+                {
+                    "rep": 0,
+                    "say": "Lift the hips."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down."
+                }
             ]
         }
     },
@@ -1804,10 +2696,22 @@
             "repetitions": 20,
             "rep_interval_seconds": 2,
             "events": [
-                { "rep": 1, "say": "Begin tapping." },
-                { "rep": 10, "say": "Halfway." },
-                { "rep": 18, "say": "Two more repetitions." },
-                { "rep": 20, "say": "Lower down." }
+                {
+                    "rep": 0,
+                    "say": "Begin tapping."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -3,
+                    "say": "Two more repetitions."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down."
+                }
             ]
         }
     },
@@ -1829,10 +2733,22 @@
             "rep_interval_seconds": 2,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Press the heel up." },
-                { "rep": 8, "say": "Halfway." },
-                { "rep": 14, "say": "Last repetition." },
-                { "rep": 15, "say": "Lower and switch." }
+                {
+                    "rep": 0,
+                    "say": "Press the heel up."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower and switch."
+                }
             ]
         }
     },
@@ -1854,10 +2770,22 @@
             "rep_interval_seconds": 2,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Lift the knee." },
-                { "rep": 8, "say": "Halfway." },
-                { "rep": 14, "say": "Last repetition." },
-                { "rep": 15, "say": "Lower and switch." }
+                {
+                    "rep": 0,
+                    "say": "Lift the knee."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower and switch."
+                }
             ]
         }
     },
@@ -1878,10 +2806,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Lift and hold." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Lower down and rest." }
+                {
+                    "rep": 0,
+                    "say": "Lift and hold."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower down and rest."
+                }
             ]
         }
     },
@@ -1902,10 +2842,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 5,
             "events": [
-                { "rep": 1, "say": "Lower the legs." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Rest." }
+                {
+                    "rep": 0,
+                    "say": "Lower the legs."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Rest."
+                }
             ]
         }
     },
@@ -1926,10 +2878,22 @@
             "repetitions": 12,
             "rep_interval_seconds": 3,
             "events": [
-                { "rep": 1, "say": "Lift the arms." },
-                { "rep": 6, "say": "Halfway." },
-                { "rep": 11, "say": "Last repetition." },
-                { "rep": 12, "say": "Lower and rest." }
+                {
+                    "rep": 0,
+                    "say": "Lift the arms."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower and rest."
+                }
             ]
         }
     },
@@ -1950,10 +2914,22 @@
             "repetitions": 12,
             "rep_interval_seconds": 3,
             "events": [
-                { "rep": 1, "say": "Lift the arms." },
-                { "rep": 6, "say": "Halfway." },
-                { "rep": 11, "say": "Last repetition." },
-                { "rep": 12, "say": "Lower and rest." }
+                {
+                    "rep": 0,
+                    "say": "Lift the arms."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower and rest."
+                }
             ]
         }
     },
@@ -1974,10 +2950,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 5,
             "events": [
-                { "rep": 1, "say": "Press the arms back." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Return and rest." }
+                {
+                    "rep": 0,
+                    "say": "Press the arms back."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Return and rest."
+                }
             ]
         }
     },
@@ -1998,10 +2986,22 @@
             "repetitions": 8,
             "rep_interval_seconds": 5,
             "events": [
-                { "rep": 1, "say": "Lean back." },
-                { "rep": 4, "say": "Halfway." },
-                { "rep": 7, "say": "One more repetition." },
-                { "rep": 8, "say": "Return upright." }
+                {
+                    "rep": 0,
+                    "say": "Lean back."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Return upright."
+                }
             ]
         }
     },
@@ -2022,10 +3022,22 @@
             "duration_seconds": 20,
             "sides": 2,
             "events": [
-                { "t": 0, "say": "Hold the star." },
-                { "t": 10, "say": "Ten seconds remaining." },
-                { "t": 15, "countdown": 5 },
-                { "t": 20, "say": "Lower down." }
+                {
+                    "t": 0,
+                    "say": "Hold the star."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Lower down."
+                }
             ]
         }
     },
@@ -2046,10 +3058,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 5,
             "events": [
-                { "rep": 1, "say": "Roll back." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "One more repetition." },
-                { "rep": 10, "say": "Sit tall and rest." }
+                {
+                    "rep": 0,
+                    "say": "Roll back."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "One more repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Sit tall and rest."
+                }
             ]
         }
     },
@@ -2070,10 +3094,22 @@
             "repetitions": 10,
             "rep_interval_seconds": 4,
             "events": [
-                { "rep": 1, "say": "Reach and stretch." },
-                { "rep": 5, "say": "Halfway." },
-                { "rep": 9, "say": "Last repetition." },
-                { "rep": 10, "say": "Stand tall." }
+                {
+                    "rep": 0,
+                    "say": "Reach and stretch."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Stand tall."
+                }
             ]
         }
     },
@@ -2094,10 +3130,22 @@
             "rep_interval_seconds": 2,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Begin circling." },
-                { "rep": 5, "say": "Reverse the direction." },
-                { "rep": 9, "say": "Last circle." },
-                { "rep": 10, "say": "Switch legs." }
+                {
+                    "rep": 0,
+                    "say": "Begin circling."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Reverse the direction."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last circle."
+                },
+                {
+                    "rep": -1,
+                    "say": "Switch legs."
+                }
             ]
         }
     },
@@ -2118,10 +3166,22 @@
             "rep_interval_seconds": 2,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Lift the leg." },
-                { "rep": 8, "say": "Halfway." },
-                { "rep": 14, "say": "Last repetition." },
-                { "rep": 15, "say": "Lower and switch." }
+                {
+                    "rep": 0,
+                    "say": "Lift the leg."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower and switch."
+                }
             ]
         }
     },
@@ -2141,10 +3201,22 @@
             "repetitions": 15,
             "rep_interval_seconds": 3,
             "events": [
-                { "rep": 1, "say": "Rise up." },
-                { "rep": 8, "say": "Halfway." },
-                { "rep": 14, "say": "Last repetition." },
-                { "rep": 15, "say": "Lower and rest." }
+                {
+                    "rep": 0,
+                    "say": "Rise up."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower and rest."
+                }
             ]
         }
     },
@@ -2166,10 +3238,22 @@
             "rep_interval_seconds": 3,
             "sides": 2,
             "events": [
-                { "rep": 1, "say": "Extend the leg." },
-                { "rep": 6, "say": "Halfway." },
-                { "rep": 11, "say": "Last repetition." },
-                { "rep": 12, "say": "Lower and switch." }
+                {
+                    "rep": 0,
+                    "say": "Extend the leg."
+                },
+                {
+                    "rep": 0.5,
+                    "say": "Halfway."
+                },
+                {
+                    "rep": -2,
+                    "say": "Last repetition."
+                },
+                {
+                    "rep": -1,
+                    "say": "Lower and switch."
+                }
             ]
         }
     },
@@ -2189,11 +3273,26 @@
         "timing": {
             "duration_seconds": 45,
             "events": [
-                { "t": 0, "say": "Hold the bridge." },
-                { "t": 20, "say": "Keep squeezing." },
-                { "t": 35, "say": "Ten seconds remaining." },
-                { "t": 40, "countdown": 5 },
-                { "t": 45, "say": "Lower the hips." }
+                {
+                    "t": 0,
+                    "say": "Hold the bridge."
+                },
+                {
+                    "t": 20,
+                    "say": "Keep squeezing."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Lower the hips."
+                }
             ]
         }
     },
@@ -2213,10 +3312,22 @@
         "timing": {
             "duration_seconds": 30,
             "events": [
-                { "t": 0, "say": "Hold the stretch." },
-                { "t": 20, "say": "Ten seconds remaining." },
-                { "t": 25, "countdown": 5 },
-                { "t": 30, "say": "Release the hands." }
+                {
+                    "t": 0,
+                    "say": "Hold the stretch."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Release the hands."
+                }
             ]
         }
     },
@@ -2236,10 +3347,22 @@
             "duration_seconds": 30,
             "sides": 2,
             "events": [
-                { "t": 0, "say": "Hold the stretch." },
-                { "t": 20, "say": "Ten seconds remaining." },
-                { "t": 25, "countdown": 5 },
-                { "t": 30, "say": "Release and switch." }
+                {
+                    "t": 0,
+                    "say": "Hold the stretch."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Release and switch."
+                }
             ]
         }
     },
@@ -2259,10 +3382,22 @@
             "duration_seconds": 30,
             "sides": 2,
             "events": [
-                { "t": 0, "say": "Hold the stretch." },
-                { "t": 20, "say": "Ten seconds remaining." },
-                { "t": 25, "countdown": 5 },
-                { "t": 30, "say": "Release and switch." }
+                {
+                    "t": 0,
+                    "say": "Hold the stretch."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Release and switch."
+                }
             ]
         }
     },
@@ -2282,11 +3417,26 @@
         "timing": {
             "duration_seconds": 60,
             "events": [
-                { "t": 0, "say": "Fold forward and hold." },
-                { "t": 30, "say": "Halfway." },
-                { "t": 50, "say": "Ten seconds remaining." },
-                { "t": 55, "countdown": 5 },
-                { "t": 60, "say": "Slowly sit up." }
+                {
+                    "t": 0,
+                    "say": "Fold forward and hold."
+                },
+                {
+                    "t": 30,
+                    "say": "Halfway."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Slowly sit up."
+                }
             ]
         }
     },
@@ -2306,10 +3456,22 @@
             "duration_seconds": 30,
             "sides": 2,
             "events": [
-                { "t": 0, "say": "Extend and hold." },
-                { "t": 20, "say": "Ten seconds remaining." },
-                { "t": 25, "countdown": 5 },
-                { "t": 30, "say": "Lower and switch." }
+                {
+                    "t": 0,
+                    "say": "Extend and hold."
+                },
+                {
+                    "t": -10,
+                    "say": "Ten seconds remaining."
+                },
+                {
+                    "t": -5,
+                    "countdown": 5
+                },
+                {
+                    "t": -1,
+                    "say": "Lower and switch."
+                }
             ]
         }
     }
