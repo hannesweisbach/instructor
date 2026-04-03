@@ -7,6 +7,8 @@ from schema import (
     TimingEvent,
     Workout,
     exercise_cues,
+    resolve_rep,
+    resolve_t,
     resolve_workout,
 )
 
@@ -234,6 +236,193 @@ class TestSides:
         cues = exercise_cues(ex)
         switch_cues = [c for c in cues if c.text == "Switch sides."]
         assert len(switch_cues) == 2
+
+
+class TestResolveRep:
+    def test_float_zero_is_first(self):
+        assert resolve_rep(0.0, 10) == 1
+
+    def test_float_one_is_last(self):
+        assert resolve_rep(1.0, 10) == 10
+
+    def test_float_half_is_middle(self):
+        assert resolve_rep(0.5, 10) == 5
+        assert resolve_rep(0.5, 20) == 10
+
+    def test_float_half_odd_total(self):
+        assert resolve_rep(0.5, 9) == 4
+
+    def test_negative_minus_one_is_last(self):
+        assert resolve_rep(-1, 10) == 10
+
+    def test_negative_minus_two_is_penultimate(self):
+        assert resolve_rep(-2, 10) == 9
+
+    def test_negative_minus_three(self):
+        assert resolve_rep(-3, 20) == 18
+
+    def test_positive_int_passthrough(self):
+        assert resolve_rep(5, 10) == 5
+
+    def test_negative_clamps_to_one(self):
+        assert resolve_rep(-10, 3) == 1
+
+    def test_float_clamps_to_bounds(self):
+        assert resolve_rep(0.0, 1) == 1
+        assert resolve_rep(1.0, 1) == 1
+
+
+class TestResolveT:
+    def test_positive_int_passthrough(self):
+        assert resolve_t(15, 30) == 15
+
+    def test_zero_is_start(self):
+        assert resolve_t(0, 30) == 0
+
+    def test_negative_one_is_last_second(self):
+        assert resolve_t(-1, 30) == 29
+
+    def test_negative_five(self):
+        assert resolve_t(-5, 45) == 40
+
+    def test_negative_ten(self):
+        assert resolve_t(-10, 45) == 35
+
+    def test_negative_clamps_to_zero(self):
+        assert resolve_t(-50, 10) == 0
+
+    def test_positive_clamps_to_duration(self):
+        assert resolve_t(100, 30) == 30
+
+    def test_float_half_is_middle(self):
+        assert resolve_t(0.5, 30) == 15
+
+    def test_float_zero_is_start(self):
+        assert resolve_t(0.0, 30) == 0
+
+    def test_float_one_is_end(self):
+        assert resolve_t(1.0, 30) == 30
+
+
+class TestResolveWorkoutTimeAddressing:
+    """Test that resolve_workout resolves hybrid t addresses before generating cues."""
+
+    def test_negative_t_resolved(self):
+        db = make_db({"ex": make_exercise(
+            name="Ex",
+            duration_seconds=30,
+            events=[
+                TimingEvent(t=0, say="Begin."),
+                TimingEvent(t=-10, say="Ten seconds."),
+                TimingEvent(t=-5, countdown=5),
+            ],
+        )})
+        workout = make_workout(Exercise(exercise="ex"))
+        cues = resolve_workout(db, workout)[0]
+        ten_sec = [c for c in cues if "Ten seconds" in c.text]
+        assert len(ten_sec) == 1
+        assert ten_sec[0].timestamp == 20
+
+    def test_t_scales_with_duration_override(self):
+        db = make_db({"ex": make_exercise(
+            name="Ex",
+            duration_seconds=30,
+            events=[
+                TimingEvent(t=0, say="Hold."),
+                TimingEvent(t=-10, say="Ten seconds."),
+                TimingEvent(t=-5, countdown=5),
+            ],
+        )})
+        workout = make_workout(Exercise(exercise="ex", duration_seconds=60))
+        cues = resolve_workout(db, workout)[0]
+        ten_sec = [c for c in cues if "Ten seconds" in c.text]
+        assert ten_sec[0].timestamp == 50
+
+    def test_resolve_does_not_mutate_db(self):
+        db = make_db({"ex": make_exercise(
+            name="Ex",
+            duration_seconds=30,
+            events=[TimingEvent(t=-10, say="Ten seconds.")],
+        )})
+        workout = make_workout(Exercise(exercise="ex"))
+        resolve_workout(db, workout)
+        assert db.root["ex"].timing.events[0].t == -10
+
+
+class TestResolveWorkoutRepAddressing:
+    """Test that resolve_workout resolves hybrid rep addresses before generating cues."""
+
+    def test_float_event_at_halfway(self):
+        db = make_db({"ex": make_exercise(
+            name="Ex",
+            repetitions=10,
+            rep_interval_seconds=2,
+            events=[TimingEvent(rep=0.5, say="Halfway.")],
+        )})
+        workout = make_workout(Exercise(exercise="ex"))
+        cues = resolve_workout(db, workout)[0]
+        halfway = [c for c in cues if "Halfway" in c.text]
+        assert len(halfway) == 1
+        assert halfway[0].text == "5: Halfway."
+
+    def test_negative_event_last_rep(self):
+        db = make_db({"ex": make_exercise(
+            name="Ex",
+            repetitions=8,
+            rep_interval_seconds=2,
+            events=[TimingEvent(rep=-1, say="Rest.")],
+        )})
+        workout = make_workout(Exercise(exercise="ex"))
+        cues = resolve_workout(db, workout)[0]
+        rest = [c for c in cues if "Rest" in c.text]
+        assert len(rest) == 1
+        assert rest[0].text == "8: Rest."
+
+    def test_negative_event_penultimate(self):
+        db = make_db({"ex": make_exercise(
+            name="Ex",
+            repetitions=10,
+            rep_interval_seconds=2,
+            events=[TimingEvent(rep=-2, say="One more.")],
+        )})
+        workout = make_workout(Exercise(exercise="ex"))
+        cues = resolve_workout(db, workout)[0]
+        one_more = [c for c in cues if "One more" in c.text]
+        assert len(one_more) == 1
+        assert one_more[0].text == "9: One more."
+
+    def test_events_scale_with_override(self):
+        """Events using hybrid addressing adapt when reps are overridden."""
+        db = make_db({"ex": make_exercise(
+            name="Ex",
+            repetitions=10,
+            rep_interval_seconds=2,
+            events=[
+                TimingEvent(rep=0.0, say="Begin."),
+                TimingEvent(rep=0.5, say="Halfway."),
+                TimingEvent(rep=-1, say="Done."),
+            ],
+        )})
+        workout = make_workout(Exercise(exercise="ex", repetitions=20))
+        cues = resolve_workout(db, workout)[0]
+        begin = [c for c in cues if "Begin" in c.text]
+        halfway = [c for c in cues if "Halfway" in c.text]
+        done = [c for c in cues if "Done" in c.text]
+        assert begin[0].text == "1: Begin."
+        assert halfway[0].text == "10: Halfway."
+        assert done[0].text == "20: Done."
+
+    def test_resolve_does_not_mutate_db(self):
+        """Deep copy ensures the original db exercises keep hybrid rep values."""
+        db = make_db({"ex": make_exercise(
+            name="Ex",
+            repetitions=10,
+            rep_interval_seconds=2,
+            events=[TimingEvent(rep=0.5, say="Halfway.")],
+        )})
+        workout = make_workout(Exercise(exercise="ex"))
+        resolve_workout(db, workout)
+        assert db.root["ex"].timing.events[0].rep == 0.5
 
 
 class TestMinimalExercise:
