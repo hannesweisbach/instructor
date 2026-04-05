@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 
 import contextlib
+import pathlib
 import typing as t
 
+import click
 import pulsectl
 
 
@@ -64,41 +66,36 @@ class AudioSink:
             self._stack.__exit__(*exc)
 
 
-class LinkCM:
-    def __init__(
-        self,
-        pulse: pulsectl.Pulse,
-        src: pulsectl.PulseSinkInputInfo,
-        dst: pulsectl.PulseSinkInfo,
-    ):
-        self.pulse = pulse
-        self.src = src
-        self.dst = dst
-        self.original_sink: int | None = src.sink
-
-    def __enter__(self):
-        print(f"{self.src} -> {self.dst}")
-        self.pulse.sink_input_move(self.src.index, self.dst.index)
-
-    def __exit__(self, *_):
-        if self.original_sink:
-            self.pulse.sink_input_move(self.src.index, self.original_sink)
-
-
-def link(
+@contextlib.asynccontextmanager
+async def link(
     pulse: pulsectl.Pulse, src: pulsectl.PulseSinkInputInfo | None, dst: AudioSink
 ):
     if src is None:
-        return contextlib.nullcontext()
-    print(f"Link {src} -> {dst}")
-    return LinkCM(pulse, src, dst.sink)
+        yield None
+        return
+    original_sink: int | None = src.sink
+    pulse.sink_input_move(src.index, dst.index)
+    print(f"Link: {src} -> {dst}")
+    try:
+        yield None
+    finally:
+        if original_sink:
+            pulse.sink_input_move(src.index, original_sink)
 
 
 from typing import Callable
 
 
+class NoneDucker:
+    async def duck(self, duration: float = 0.8) -> None:
+        await asyncio.sleep(duration)
+
+    async def unduck(self, duration: float = 0.8) -> None:
+        await asyncio.sleep(duration)
+
+
 # TODO: MusicPlayer needs to register for pulsectl events to get notified when its sink disappears (music paused/stopped(?)) and/or re-appears.
-class MusicPlayer:
+class PulseDucker:
     def __init__(
         self,
         pulse: pulsectl.Pulse,
@@ -113,14 +110,14 @@ class MusicPlayer:
         self._pre_duck_volume = self.pulse.volume_get_all_chans(self.sink)
 
     async def duck(self, duration: float = 0.8) -> None:
-        self._pre_duck_volume = self.pulse.volume_get_all_chans(self.sink)
+        # self._pre_duck_volume = self.pulse.volume_get_all_chans(self.sink)
         await self.fade_fn(self.pulse, self.sink, self.background_volume, duration)
 
     async def unduck(self, duration: float = 0.8) -> None:
         await self.fade_fn(self.pulse, self.sink, self._pre_duck_volume, duration)
 
 
-def find_app(pulse: pulsectl.Pulse, name: str) -> pulsectl.PulseSinkInputInfo | None:
+def find_app(pulse: pulsectl.Pulse, name: str) -> pulsectl.PulseSinkInputInfo:
     sinks = pulse.sink_input_list()
     for s in sinks:
         if s.proplist.get("application.name") == name:
@@ -129,7 +126,9 @@ def find_app(pulse: pulsectl.Pulse, name: str) -> pulsectl.PulseSinkInputInfo | 
     for s in sinks:
         app = s.proplist.get("application.name", "<unknown>")
         print(f"  {app}")
-    return None
+
+    # TODO: register event listener
+    raise RuntimeError(f"Application {name} not found.")
 
 
 STEP_INTERVAL = 0.02
@@ -213,6 +212,67 @@ async def fade_db_smooth(pulse, sink_input, to_vol, duration=1.0):
         pulse.volume_set_all_chans(sink_input, db_to_linear(db))
         await asyncio.sleep(STEP_INTERVAL)
     pulse.volume_set_all_chans(sink_input, to_vol)
+
+
+FADES = {
+    "db": fade_db,
+    "db_smooth": fade_db_smooth,
+    "equal_power": fade_equal_power,
+    "smooth": fade_smooth,
+    "linear": fade_volume,
+}
+
+
+def platform_options(f):
+    """Linux-specific CLI options."""
+    f = click.option(
+        "--fade", type=click.Choice(list(FADES)), default="db_smooth", show_default=True
+    )(f)
+    return f
+
+
+class LinuxPlayer:
+
+    def __init__(self, ducker: PulseDucker, tts_sink: str | None):
+        self.ducker = ducker
+        self._tts_args = ["-D", f"pulse:{tts_sink}"] if tts_sink else []
+
+    async def play(self, file: pathlib.Path):
+        await self.ducker.duck()
+
+        proc = await asyncio.create_subprocess_exec(
+            "aplay",
+            *self._tts_args,
+            str(file),
+            stdout=asyncio.subprocess.DEVNULL,
+            stderr=asyncio.subprocess.DEVNULL,
+        )
+        await proc.wait()
+        await self.ducker.unduck()
+
+
+import asyncio
+
+
+@contextlib.asynccontextmanager
+async def load_player_linux(
+    player: str | None, fade: str = "", background_volume: float = 0.4
+):
+    async with asyncio.AsyncExitStack() as stack:
+        if player:
+            pulse = stack.enter_context(pulsectl.Pulse())
+            sink = find_app(pulse, player)
+            ducker = PulseDucker(pulse, sink, FADES[fade], background_volume)
+            tts_mod = stack.enter_context(AudioSink(pulse, "TTS"))
+            m = stack.enter_context(AudioSink(pulse, "Music"))
+            stack.enter_async_context(link(pulse, src=sink, dst=m))
+            tts_mod.volume(0.4)
+            tts_sink = tts_mod.sink_name
+        else:
+            ducker = NoneDucker()
+            tts_sink = None
+        stack.push_async_callback(ducker.unduck)
+        yield LinuxPlayer(ducker=ducker, tts_sink=tts_sink)
 
 
 if __name__ == "__main__":

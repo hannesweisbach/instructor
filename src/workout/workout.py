@@ -1,12 +1,8 @@
 #!/usr/bin/env python3
 
 import asyncio
-import contextlib
-import functools
 
 import click
-import pulsectl
-
 from schema import (
     ExcerciseDB,
     Exercise,
@@ -14,17 +10,7 @@ from schema import (
     Workout,
     resolve_workout,
 )
-from audio import (
-    MusicPlayer,
-    fade_db,
-    fade_db_smooth,
-    fade_equal_power,
-    fade_smooth,
-    fade_volume,
-    find_app,
-    link,
-    AudioSink,
-)
+from workout.audio import platform_options, load_player, Player
 import tts
 from tts import Mimic3Backend, PiperBackend, TTSBackend
 
@@ -49,23 +35,11 @@ def presynth_workout(workout: list[list[SpeechCue]], backend: TTSBackend) -> Non
 async def play_workout(
     workout: list[list[SpeechCue]],
     backend: TTSBackend,
-    player: MusicPlayer | None,
-    tts_sink: str,
+    player: Player,
 ) -> None:
     loop = asyncio.get_running_loop()
     duck_duration = 0.8
     epoch = loop.time()
-    tts_args = ["-D", f"pulse:{tts_sink}"] if tts_sink else []
-
-    async def play_audio(path):
-        proc = await asyncio.create_subprocess_exec(
-            "aplay",
-            *tts_args,
-            str(path),
-            stdout=asyncio.subprocess.DEVNULL,
-            stderr=asyncio.subprocess.DEVNULL,
-        )
-        await proc.wait()
 
     for exercise_cues in workout:
         for cue in exercise_cues:
@@ -80,27 +54,10 @@ async def play_workout(
             if delay > 0:
                 await asyncio.sleep(delay)
 
-            if player:
-                await player.duck(duck_duration)
-            else:
-                await asyncio.sleep(duck_duration)
-
-            await play_audio(audio)
-
-            if player:
-                await player.unduck(duck_duration)
-            else:
-                await asyncio.sleep(duck_duration)
+            await player.play(audio)
 
 
 BACKENDS = {"piper": PiperBackend, "mimic3": Mimic3Backend}
-FADES = {
-    "db": fade_db,
-    "db_smooth": fade_db_smooth,
-    "equal_power": fade_equal_power,
-    "smooth": fade_smooth,
-    "linear": fade_volume,
-}
 MODES = ["print", "presynth", "speech"]
 
 
@@ -151,9 +108,7 @@ def common_options(f):
         default="piper",
         show_default=True,
     )(f)
-    f = click.option(
-        "--fade", type=click.Choice(list(FADES)), default="db_smooth", show_default=True
-    )(f)
+    f = platform_options(f)
     f = click.option(
         "--music-player",
         default=None,
@@ -172,9 +127,9 @@ def dispatch_workout(
     mode: str,
     workout_cues: list[list[SpeechCue]],
     backend: str,
-    fade: str,
-    music_player: str | None,
-    background_volume: float,
+    music_player: str | None = None,
+    background_volume: float = 0.3,
+    fade: str = "db_smooth",
 ) -> None:
     if mode == "print":
         print_workout(workout_cues)
@@ -186,24 +141,9 @@ def dispatch_workout(
         presynth_workout(workout_cues, tts_backend)
         return
 
-    pulse = pulsectl.Pulse("workout")
-
-    player: MusicPlayer | None = None
-    sink = None
-    if music_player:
-        sink = find_app(pulse, music_player)
-        if not sink:
-            raise click.Abort()
-        player = MusicPlayer(pulse, sink, FADES[fade], background_volume)
-
     async def _run() -> None:
-        with AudioSink(pulse, "TTS") as tts_mod, AudioSink(pulse, "Music") as m, link(pulse, src=sink, dst=m):
-            tts_mod.volume(0.4)
-            try:
-                await play_workout(workout_cues, tts_backend, player, tts_mod.sink_name)
-            finally:
-                if player:
-                    await player.unduck()
+        async with load_player(music_player) as player:
+            await play_workout(workout_cues, tts_backend, player)
 
     asyncio.run(_run())
 
@@ -216,10 +156,10 @@ def run(
     ctx: click.Context,
     mode: str,
     backend: str,
-    fade: str,
     music_player: str | None,
     background_volume: float,
     workout_path: str,
+    **platform_kwargs,
 ) -> None:
     """Run a workout."""
     exercise_db: ExcerciseDB = ctx.obj["exercise_db"]
@@ -228,7 +168,14 @@ def run(
         workout = Workout.model_validate_json(f.read())
 
     workout_cues = resolve_workout(exercise_db, workout)
-    dispatch_workout(mode, workout_cues, backend, fade, music_player, background_volume)
+    dispatch_workout(
+        mode,
+        workout_cues,
+        backend,
+        music_player=music_player,
+        background_volume=background_volume,
+        **platform_kwargs,
+    )
 
 
 @cli.command("run-exercise")
@@ -239,10 +186,10 @@ def run_single_exercise(
     ctx: click.Context,
     mode: str,
     backend: str,
-    fade: str,
     music_player: str | None,
     background_volume: float,
     exercise_key: str,
+    **platform_kwargs,
 ) -> None:
     """Run a single exercise by its key (e.g. dead_bug)."""
     exercise_db: ExcerciseDB = ctx.obj["exercise_db"]
@@ -257,7 +204,14 @@ def run_single_exercise(
         name="", description="", exercises=[Exercise(exercise=exercise_key)]
     )
     workout_cues = resolve_workout(exercise_db, workout)
-    dispatch_workout(mode, workout_cues, backend, fade, music_player, background_volume)
+    dispatch_workout(
+        mode,
+        workout_cues,
+        backend,
+        music_player=music_player,
+        background_volume=background_volume,
+        **platform_kwargs,
+    )
 
 
 if __name__ == "__main__":

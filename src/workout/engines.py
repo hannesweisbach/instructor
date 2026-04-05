@@ -1,7 +1,7 @@
 import asyncio
 
 import tts
-from audio import MusicPlayer
+from workout.audio._linux import PulseDucker
 
 
 class SpeechEngine:
@@ -14,7 +14,7 @@ class SpeechEngine:
         self,
         loop: asyncio.AbstractEventLoop,
         backend: tts.TTSBackend,
-        music_player: MusicPlayer | None = None,
+        music_player: PulseDucker | None = None,
         tts_sink_name: str | None = None,
     ):
         self._loop = loop
